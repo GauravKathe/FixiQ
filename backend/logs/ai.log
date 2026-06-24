@@ -1,0 +1,1003 @@
+{"timestamp":"2026-04-20T05:07:47.189Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:08:05.282Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:09:38.860Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:09:53.301Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:13:29.556Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:13:39.785Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:13:48.509Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:13:58.015Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:18:56.915Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:19:08.918Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:19:32.279Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:19:33.903Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"go"}}}
+{"timestamp":"2026-04-20T05:19:33.904Z","level":"ERROR","message":"Generate plan error","error":"Cannot read properties of undefined (reading 'split')","stack":"TypeError: Cannot read properties of undefined (reading 'split')\n    at UnifiedTemplateSystem._writeFile (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:146:28)\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:22:24)\n    at /Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:287:23\n    at Array.forEach (<anonymous>)\n    at UnifiedTemplateSystem.generateScript (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:285:11)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2043:46\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"}
+{"timestamp":"2026-04-20T05:20:12.272Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:20:13.428Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"go"}}}
+{"timestamp":"2026-04-20T05:20:13.428Z","level":"ERROR","message":"Generate plan error","error":"Cannot read properties of undefined (reading 'split')","stack":"TypeError: Cannot read properties of undefined (reading 'split')\n    at UnifiedTemplateSystem._writeFile (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:146:28)\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:22:24)\n    at /Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:287:23\n    at Array.forEach (<anonymous>)\n    at UnifiedTemplateSystem.generateScript (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:285:11)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2043:46\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"}
+{"timestamp":"2026-04-20T05:20:30.283Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:20:31.223Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"go"}}}
+{"timestamp":"2026-04-20T05:20:31.226Z","level":"ERROR","message":"Generate plan error","error":"Cannot read properties of undefined (reading 'split')","stack":"TypeError: Cannot read properties of undefined (reading 'split')\n    at UnifiedTemplateSystem._writeFile (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:146:28)\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:22:24)\n    at /Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:287:23\n    at Array.forEach (<anonymous>)\n    at UnifiedTemplateSystem.generateScript (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:285:11)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2043:46\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"}
+{"timestamp":"2026-04-20T05:20:53.180Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:20:54.304Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"go"}}}
+{"timestamp":"2026-04-20T05:20:54.383Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-4306.sh","id":"69e5b7b64b8ec61ba9bab339"}
+{"timestamp":"2026-04-20T05:21:11.509Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:21:12.363Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"go"}}}
+{"timestamp":"2026-04-20T05:21:12.400Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-2363.sh","id":"69e5b7c84b8ec61ba9bab33b"}
+{"timestamp":"2026-04-20T05:21:13.419Z","level":"INFO","message":"Starting plan generation","prompt":"install node","engine":"ollama"}
+{"timestamp":"2026-04-20T05:21:19.100Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:21:20.118Z","level":"INFO","message":"Starting plan generation","prompt":"create directory test-project","engine":"ollama"}
+{"timestamp":"2026-04-20T05:21:21.417Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/Users/username/test-project"}}}
+{"timestamp":"2026-04-20T05:21:21.422Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-directory-test-project-1417.sh","id":"69e5b7d14b8ec61ba9bab33d"}
+{"timestamp":"2026-04-20T05:21:22.437Z","level":"INFO","message":"Starting plan generation","prompt":"setup react app","engine":"ollama"}
+{"timestamp":"2026-04-20T05:21:29.051Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:23:23.171Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:23:24.605Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"go"}}}
+{"timestamp":"2026-04-20T05:23:24.649Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-4606.sh","id":"69e5b84c4b8ec61ba9bab33f"}
+{"timestamp":"2026-04-20T05:23:36.758Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:23:38.220Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"go"}}}
+{"timestamp":"2026-04-20T05:23:38.341Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-8225.sh","id":"69e5b85ac5437ed06e71aa72"}
+{"timestamp":"2026-04-20T05:24:22.358Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:24:23.696Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"go"}}}
+{"timestamp":"2026-04-20T05:24:23.743Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-3699.sh","id":"69e5b88774b713e93f2bcfa0"}
+{"timestamp":"2026-04-20T05:25:48.460Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:25:49.659Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"go"}}}
+{"timestamp":"2026-04-20T05:25:49.704Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-9660.sh","id":"69e5b8dd3456e47181453547"}
+{"timestamp":"2026-04-20T05:27:01.031Z","level":"INFO","message":"Starting plan generation","prompt":"check python version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:27:02.595Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-04-20T05:27:02.650Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-python-version-2601.sh","id":"69e5b9268571f23bc4153eea"}
+{"timestamp":"2026-04-20T05:31:36.324Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:31:37.858Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"go"}}}
+{"timestamp":"2026-04-20T05:31:37.877Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-7859.sh","id":"69e5ba3984c605161f52540c"}
+{"timestamp":"2026-04-20T05:33:39.524Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:33:40.714Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"go"}}}
+{"timestamp":"2026-04-20T05:33:40.755Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-0717.sh","id":"69e5bab484c605161f52540e"}
+{"timestamp":"2026-04-20T05:33:42.845Z","level":"INFO","message":"Starting plan generation","prompt":"check python version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:33:43.834Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-04-20T05:33:43.842Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-python-version-3835.sh","id":"69e5bab784c605161f525410"}
+{"timestamp":"2026-04-20T05:33:45.924Z","level":"INFO","message":"Starting plan generation","prompt":"check node version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:33:46.977Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"node"}}}
+{"timestamp":"2026-04-20T05:33:46.983Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-node-version-6977.sh","id":"69e5baba84c605161f525412"}
+{"timestamp":"2026-04-20T05:33:49.140Z","level":"INFO","message":"Starting plan generation","prompt":"check git version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:33:50.118Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"git"}}}
+{"timestamp":"2026-04-20T05:33:50.123Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-git-version-0119.sh","id":"69e5babe84c605161f525414"}
+{"timestamp":"2026-04-20T05:33:52.159Z","level":"INFO","message":"Starting plan generation","prompt":"create test directory","engine":"ollama"}
+{"timestamp":"2026-04-20T05:33:53.353Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/Users/username/Documents/test_directory"}}}
+{"timestamp":"2026-04-20T05:33:53.357Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-test-directory-3354.sh","id":"69e5bac184c605161f525416"}
+{"timestamp":"2026-04-20T05:33:55.384Z","level":"INFO","message":"Starting plan generation","prompt":"create project folder","engine":"ollama"}
+{"timestamp":"2026-04-20T05:33:56.583Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/Users/username/Documents/project"}}}
+{"timestamp":"2026-04-20T05:33:56.589Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-project-folder-6583.sh","id":"69e5bac484c605161f525418"}
+{"timestamp":"2026-04-20T05:33:58.616Z","level":"INFO","message":"Starting plan generation","prompt":"install docker","engine":"ollama"}
+{"timestamp":"2026-04-20T05:34:05.547Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:34:07.566Z","level":"INFO","message":"Starting plan generation","prompt":"install terraform","engine":"ollama"}
+{"timestamp":"2026-04-20T05:34:14.458Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:34:16.479Z","level":"INFO","message":"Starting plan generation","prompt":"setup python project","engine":"ollama"}
+{"timestamp":"2026-04-20T05:34:24.846Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:34:26.865Z","level":"INFO","message":"Starting plan generation","prompt":"create react application","engine":"ollama"}
+{"timestamp":"2026-04-20T05:34:28.236Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_REACT_APP","payload":{}}}
+{"timestamp":"2026-04-20T05:34:28.237Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: CREATE_REACT_APP","stack":"Error: Unsupported action: CREATE_REACT_APP\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:35:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2044:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"}
+{"timestamp":"2026-04-20T05:43:39.452Z","level":"INFO","message":"Starting plan generation","prompt":"install docker with sudo","engine":"ollama"}
+{"timestamp":"2026-04-20T05:43:50.277Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"docker","sudo":true}}}
+{"timestamp":"2026-04-20T05:43:50.293Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-docker-with-sudo-0279.sh","id":"69e5bd16b1d4b87cf891edbe"}
+{"timestamp":"2026-04-20T05:47:51.017Z","level":"INFO","message":"Starting plan generation","prompt":"install docker","engine":"ollama"}
+{"timestamp":"2026-04-20T05:47:58.336Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:48:27.986Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:48:29.887Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"go"}}}
+{"timestamp":"2026-04-20T05:48:29.931Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-9889.sh","id":"69e5be2d0df1f7509b0552f4"}
+{"timestamp":"2026-04-20T05:49:46.631Z","level":"INFO","message":"Starting plan generation","prompt":"check python version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:49:48.834Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-04-20T05:49:48.864Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-python-version-8834.sh","id":"69e5be7c0df1f7509b0552f6"}
+{"timestamp":"2026-04-20T05:49:50.382Z","level":"INFO","message":"Starting plan generation","prompt":"install python 3.11","engine":"ollama"}
+{"timestamp":"2026-04-20T05:49:51.385Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"python"}}}
+{"timestamp":"2026-04-20T05:49:51.390Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-python-3-11-1386.sh","id":"69e5be7f0df1f7509b0552f8"}
+{"timestamp":"2026-04-20T05:49:52.910Z","level":"INFO","message":"Starting plan generation","prompt":"create python virtual environment","engine":"ollama"}
+{"timestamp":"2026-04-20T05:49:59.089Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:50:00.601Z","level":"INFO","message":"Starting plan generation","prompt":"install pip packages requests and flask","engine":"ollama"}
+{"timestamp":"2026-04-20T05:50:05.879Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:50:07.399Z","level":"INFO","message":"Starting plan generation","prompt":"setup django project","engine":"ollama"}
+{"timestamp":"2026-04-20T05:50:18.622Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:50:20.133Z","level":"INFO","message":"Starting plan generation","prompt":"check pip version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:50:21.701Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"pip"}}}
+{"timestamp":"2026-04-20T05:50:21.705Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-pip-version-1701.sh","id":"69e5be9d0df1f7509b0552fa"}
+{"timestamp":"2026-04-20T05:50:21.716Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:50:22.815Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"go"}}}
+{"timestamp":"2026-04-20T05:50:22.822Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-2815.sh","id":"69e5be9e0df1f7509b0552fc"}
+{"timestamp":"2026-04-20T05:50:24.351Z","level":"INFO","message":"Starting plan generation","prompt":"install go 1.21","engine":"ollama"}
+{"timestamp":"2026-04-20T05:50:25.360Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"go"}}}
+{"timestamp":"2026-04-20T05:50:25.370Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-go-1-21-5364.sh","id":"69e5bea10df1f7509b0552fe"}
+{"timestamp":"2026-04-20T05:50:26.888Z","level":"INFO","message":"Starting plan generation","prompt":"create go module","engine":"ollama"}
+{"timestamp":"2026-04-20T05:50:28.204Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_GO_MODULE","payload":{"action":"RUN_COMMAND","command":"go mod init"}}}
+{"timestamp":"2026-04-20T05:50:28.205Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: CREATE_GO_MODULE","stack":"Error: Unsupported action: CREATE_GO_MODULE\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:60:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2044:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"}
+{"timestamp":"2026-04-20T05:50:29.712Z","level":"INFO","message":"Starting plan generation","prompt":"setup go project","engine":"ollama"}
+{"timestamp":"2026-04-20T05:50:35.198Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:50:36.732Z","level":"INFO","message":"Starting plan generation","prompt":"install golangci-lint","engine":"ollama"}
+{"timestamp":"2026-04-20T05:50:38.118Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"golangci-lint"}}}
+{"timestamp":"2026-04-20T05:50:38.122Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-golangci-lint-8119.sh","id":"69e5beae0df1f7509b055300"}
+{"timestamp":"2026-04-20T05:50:39.660Z","level":"INFO","message":"Starting plan generation","prompt":"check gopath","engine":"ollama"}
+{"timestamp":"2026-04-20T05:50:40.762Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"gopath"}}}
+{"timestamp":"2026-04-20T05:50:40.770Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-gopath-0764.sh","id":"69e5beb00df1f7509b055302"}
+{"timestamp":"2026-04-20T05:50:40.784Z","level":"INFO","message":"Starting plan generation","prompt":"check node version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:50:41.912Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"node"}}}
+{"timestamp":"2026-04-20T05:50:41.924Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-node-version-1914.sh","id":"69e5beb10df1f7509b055304"}
+{"timestamp":"2026-04-20T05:50:43.478Z","level":"INFO","message":"Starting plan generation","prompt":"install node 18","engine":"ollama"}
+{"timestamp":"2026-04-20T05:50:44.890Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"node@18"}}}
+{"timestamp":"2026-04-20T05:50:44.900Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-node-18-4892.sh","id":"69e5beb40df1f7509b055306"}
+{"timestamp":"2026-04-20T05:51:34.315Z","level":"INFO","message":"Starting plan generation","prompt":"check python version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:51:39.349Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-04-20T05:51:39.399Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-python-version-9351.sh","id":"69e5beeb0df1f7509b055308"}
+{"timestamp":"2026-04-20T05:51:40.963Z","level":"INFO","message":"Starting plan generation","prompt":"install python 3.11","engine":"ollama"}
+{"timestamp":"2026-04-20T05:51:41.959Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"python"}}}
+{"timestamp":"2026-04-20T05:51:41.967Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-python-3-11-1960.sh","id":"69e5beed0df1f7509b05530a"}
+{"timestamp":"2026-04-20T05:51:43.487Z","level":"INFO","message":"Starting plan generation","prompt":"create python virtual environment","engine":"ollama"}
+{"timestamp":"2026-04-20T05:51:49.595Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_PYTHON_ENVIRONMENT","payload":{}}}
+{"timestamp":"2026-04-20T05:51:49.598Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: CREATE_PYTHON_ENVIRONMENT","stack":"Error: Unsupported action: CREATE_PYTHON_ENVIRONMENT\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:60:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2044:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"}
+{"timestamp":"2026-04-20T05:51:51.134Z","level":"INFO","message":"Starting plan generation","prompt":"install pip packages requests and flask","engine":"ollama"}
+{"timestamp":"2026-04-20T05:51:57.895Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:51:59.406Z","level":"INFO","message":"Starting plan generation","prompt":"setup django project","engine":"ollama"}
+{"timestamp":"2026-04-20T05:52:11.348Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:52:12.950Z","level":"INFO","message":"Starting plan generation","prompt":"check pip version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:52:15.738Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"pip"}}}
+{"timestamp":"2026-04-20T05:52:15.780Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-pip-version-5742.sh","id":"69e5bf0f0df1f7509b05530c"}
+{"timestamp":"2026-04-20T05:52:15.798Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:52:16.911Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"go"}}}
+{"timestamp":"2026-04-20T05:52:16.915Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-6911.sh","id":"69e5bf100df1f7509b05530e"}
+{"timestamp":"2026-04-20T05:52:18.523Z","level":"INFO","message":"Starting plan generation","prompt":"install go 1.21","engine":"ollama"}
+{"timestamp":"2026-04-20T05:52:19.572Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"go"}}}
+{"timestamp":"2026-04-20T05:52:19.587Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-go-1-21-9572.sh","id":"69e5bf130df1f7509b055310"}
+{"timestamp":"2026-04-20T05:52:21.201Z","level":"INFO","message":"Starting plan generation","prompt":"create go module","engine":"ollama"}
+{"timestamp":"2026-04-20T05:52:22.613Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_GO_MODULE","payload":{"action":"RUN_COMMAND","command":"go mod init"}}}
+{"timestamp":"2026-04-20T05:52:22.615Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: CREATE_GO_MODULE","stack":"Error: Unsupported action: CREATE_GO_MODULE\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:60:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2044:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"}
+{"timestamp":"2026-04-20T05:52:24.145Z","level":"INFO","message":"Starting plan generation","prompt":"setup go project","engine":"ollama"}
+{"timestamp":"2026-04-20T05:52:32.030Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:52:33.613Z","level":"INFO","message":"Starting plan generation","prompt":"install golangci-lint","engine":"ollama"}
+{"timestamp":"2026-04-20T05:52:35.367Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"golangci-lint"}}}
+{"timestamp":"2026-04-20T05:52:35.404Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-golangci-lint-5369.sh","id":"69e5bf230df1f7509b055312"}
+{"timestamp":"2026-04-20T05:52:36.948Z","level":"INFO","message":"Starting plan generation","prompt":"check gopath","engine":"ollama"}
+{"timestamp":"2026-04-20T05:52:42.927Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"gopath"}}}
+{"timestamp":"2026-04-20T05:52:42.932Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-gopath-2927.sh","id":"69e5bf2a0df1f7509b055314"}
+{"timestamp":"2026-04-20T05:52:42.952Z","level":"INFO","message":"Starting plan generation","prompt":"check node version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:52:47.525Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"node"}}}
+{"timestamp":"2026-04-20T05:52:47.530Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-node-version-7525.sh","id":"69e5bf2f0df1f7509b055316"}
+{"timestamp":"2026-04-20T05:52:49.047Z","level":"INFO","message":"Starting plan generation","prompt":"install node 18","engine":"ollama"}
+{"timestamp":"2026-04-20T05:52:50.205Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"node@18"}}}
+{"timestamp":"2026-04-20T05:52:50.211Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-node-18-0206.sh","id":"69e5bf320df1f7509b055318"}
+{"timestamp":"2026-04-20T05:52:51.758Z","level":"INFO","message":"Starting plan generation","prompt":"create node project","engine":"ollama"}
+{"timestamp":"2026-04-20T05:52:53.063Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_NODE_PROJECT","payload":{}}}
+{"timestamp":"2026-04-20T05:52:53.066Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: CREATE_NODE_PROJECT","stack":"Error: Unsupported action: CREATE_NODE_PROJECT\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:60:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2044:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"}
+{"timestamp":"2026-04-20T05:52:54.587Z","level":"INFO","message":"Starting plan generation","prompt":"install npm packages express and nodemon","engine":"ollama"}
+{"timestamp":"2026-04-20T05:53:02.229Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:53:03.810Z","level":"INFO","message":"Starting plan generation","prompt":"check npm version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:53:05.494Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"npm"}}}
+{"timestamp":"2026-04-20T05:53:05.504Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-npm-version-5495.sh","id":"69e5bf410df1f7509b05531a"}
+{"timestamp":"2026-04-20T05:53:07.029Z","level":"INFO","message":"Starting plan generation","prompt":"setup react app","engine":"ollama"}
+{"timestamp":"2026-04-20T05:53:24.672Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:53:24.703Z","level":"INFO","message":"Starting plan generation","prompt":"check docker version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:53:27.227Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"docker"}}}
+{"timestamp":"2026-04-20T05:53:27.240Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-docker-version-7228.sh","id":"69e5bf570df1f7509b05531c"}
+{"timestamp":"2026-04-20T05:53:28.968Z","level":"INFO","message":"Starting plan generation","prompt":"install docker","engine":"ollama"}
+{"timestamp":"2026-04-20T05:53:38.260Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:53:39.791Z","level":"INFO","message":"Starting plan generation","prompt":"check git version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:53:41.450Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"git"}}}
+{"timestamp":"2026-04-20T05:53:41.458Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-git-version-1450.sh","id":"69e5bf650df1f7509b05531e"}
+{"timestamp":"2026-04-20T05:53:42.987Z","level":"INFO","message":"Starting plan generation","prompt":"install kubectl","engine":"ollama"}
+{"timestamp":"2026-04-20T05:53:44.168Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"kubectl"}}}
+{"timestamp":"2026-04-20T05:53:44.177Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-kubectl-4170.sh","id":"69e5bf680df1f7509b055320"}
+{"timestamp":"2026-04-20T05:53:45.698Z","level":"INFO","message":"Starting plan generation","prompt":"check terraform version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:53:46.843Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"terraform"}}}
+{"timestamp":"2026-04-20T05:53:46.851Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-terraform-version-6844.sh","id":"69e5bf6a0df1f7509b055322"}
+{"timestamp":"2026-04-20T05:53:48.414Z","level":"INFO","message":"Starting plan generation","prompt":"install ansible","engine":"ollama"}
+{"timestamp":"2026-04-20T05:53:49.960Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"ansible"}}}
+{"timestamp":"2026-04-20T05:53:49.980Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-ansible-9962.sh","id":"69e5bf6d0df1f7509b055324"}
+{"timestamp":"2026-04-20T05:53:50.106Z","level":"INFO","message":"Starting plan generation","prompt":"check system info","engine":"ollama"}
+{"timestamp":"2026-04-20T05:53:57.693Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"brew"}}}
+{"timestamp":"2026-04-20T05:53:57.701Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-system-info-7697.sh","id":"69e5bf750df1f7509b055326"}
+{"timestamp":"2026-04-20T05:53:59.224Z","level":"INFO","message":"Starting plan generation","prompt":"create backup directory","engine":"ollama"}
+{"timestamp":"2026-04-20T05:54:01.086Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/home/user/backup"}}}
+{"timestamp":"2026-04-20T05:54:01.101Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-backup-directory-1093.sh","id":"69e5bf790df1f7509b055328"}
+{"timestamp":"2026-04-20T05:54:02.633Z","level":"INFO","message":"Starting plan generation","prompt":"check disk space","engine":"ollama"}
+{"timestamp":"2026-04-20T05:54:03.692Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_DISK_SPACE","payload":{}}}
+{"timestamp":"2026-04-20T05:54:03.696Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: CHECK_DISK_SPACE","stack":"Error: Unsupported action: CHECK_DISK_SPACE\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:60:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2044:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"}
+{"timestamp":"2026-04-20T05:54:05.222Z","level":"INFO","message":"Starting plan generation","prompt":"list all installed packages","engine":"ollama"}
+{"timestamp":"2026-04-20T05:54:06.899Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"LIST_INSTALLED_PACKAGES","payload":{}}}
+{"timestamp":"2026-04-20T05:54:06.900Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: LIST_INSTALLED_PACKAGES","stack":"Error: Unsupported action: LIST_INSTALLED_PACKAGES\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:60:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2044:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"}
+{"timestamp":"2026-04-20T05:54:08.607Z","level":"INFO","message":"Starting plan generation","prompt":"update system packages","engine":"ollama"}
+{"timestamp":"2026-04-20T05:54:10.238Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"UPDATE_PACKAGES","payload":{}}}
+{"timestamp":"2026-04-20T05:54:10.242Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: UPDATE_PACKAGES","stack":"Error: Unsupported action: UPDATE_PACKAGES\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:60:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2044:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"}
+{"timestamp":"2026-04-20T05:54:11.778Z","level":"INFO","message":"Starting plan generation","prompt":"check memory usage","engine":"ollama"}
+{"timestamp":"2026-04-20T05:54:13.242Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_MEMORY_USAGE","payload":{}}}
+{"timestamp":"2026-04-20T05:54:13.246Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: CHECK_MEMORY_USAGE","stack":"Error: Unsupported action: CHECK_MEMORY_USAGE\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:60:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2044:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"}
+{"timestamp":"2026-04-20T05:54:13.314Z","level":"INFO","message":"Starting plan generation","prompt":"check mysql version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:54:14.656Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"mysql"}}}
+{"timestamp":"2026-04-20T05:54:14.696Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-mysql-version-4656.sh","id":"69e5bf860df1f7509b05532a"}
+{"timestamp":"2026-04-20T05:54:16.232Z","level":"INFO","message":"Starting plan generation","prompt":"install postgresql","engine":"ollama"}
+{"timestamp":"2026-04-20T05:54:27.332Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:54:28.864Z","level":"INFO","message":"Starting plan generation","prompt":"setup mongodb","engine":"ollama"}
+{"timestamp":"2026-04-20T05:54:39.669Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T05:54:41.224Z","level":"INFO","message":"Starting plan generation","prompt":"check redis version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:54:43.720Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"redis"}}}
+{"timestamp":"2026-04-20T05:54:43.753Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-redis-version-3721.sh","id":"69e5bfa30df1f7509b05532c"}
+{"timestamp":"2026-04-20T05:54:45.280Z","level":"INFO","message":"Starting plan generation","prompt":"install sqlite3","engine":"ollama"}
+{"timestamp":"2026-04-20T05:54:46.559Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"sqlite3"}}}
+{"timestamp":"2026-04-20T05:54:46.575Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-sqlite3-6560.sh","id":"69e5bfa60df1f7509b05532e"}
+{"timestamp":"2026-04-20T05:54:46.600Z","level":"INFO","message":"Starting plan generation","prompt":"check aws cli version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:54:48.526Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"awscli"}}}
+{"timestamp":"2026-04-20T05:54:48.537Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-aws-cli-version-8527.sh","id":"69e5bfa80df1f7509b055330"}
+{"timestamp":"2026-04-20T05:54:50.082Z","level":"INFO","message":"Starting plan generation","prompt":"install azure cli","engine":"ollama"}
+{"timestamp":"2026-04-20T05:54:51.581Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"azure-cli"}}}
+{"timestamp":"2026-04-20T05:54:51.674Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-azure-cli-1583.sh","id":"69e5bfab0df1f7509b055332"}
+{"timestamp":"2026-04-20T05:54:53.508Z","level":"INFO","message":"Starting plan generation","prompt":"check gcloud version","engine":"ollama"}
+{"timestamp":"2026-04-20T05:54:54.921Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"gcloud"}}}
+{"timestamp":"2026-04-20T05:54:54.930Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-gcloud-version-4921.sh","id":"69e5bfae0df1f7509b055334"}
+{"timestamp":"2026-04-20T05:54:56.456Z","level":"INFO","message":"Starting plan generation","prompt":"install terraform","engine":"ollama"}
+{"timestamp":"2026-04-20T05:54:57.732Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"terraform"}}}
+{"timestamp":"2026-04-20T05:54:57.884Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-terraform-7733.sh","id":"69e5bfb10df1f7509b055336"}
+{"timestamp":"2026-04-20T06:14:20.730Z","level":"INFO","message":"Starting plan generation","prompt":"check python version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:14:42.117Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-04-20T06:14:42.182Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-python-version-2122.sh","id":"69e5c452c5e7c4ed0aa2cda4"}
+{"timestamp":"2026-04-20T06:14:43.797Z","level":"INFO","message":"Starting plan generation","prompt":"install python 3.11","engine":"ollama"}
+{"timestamp":"2026-04-20T06:14:44.967Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"python"}}}
+{"timestamp":"2026-04-20T06:14:45.021Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-python-3-11-4970.sh","id":"69e5c454c5e7c4ed0aa2cda6"}
+{"timestamp":"2026-04-20T06:14:46.592Z","level":"INFO","message":"Starting plan generation","prompt":"create python virtual environment","engine":"ollama"}
+{"timestamp":"2026-04-20T06:14:47.852Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_PYTHON_ENVIRONMENT","payload":{}}}
+{"timestamp":"2026-04-20T06:14:47.856Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: CREATE_PYTHON_ENVIRONMENT","stack":"Error: Unsupported action: CREATE_PYTHON_ENVIRONMENT\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:60:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2042:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)"}
+{"timestamp":"2026-04-20T06:14:49.401Z","level":"INFO","message":"Starting plan generation","prompt":"install pip packages requests and flask","engine":"ollama"}
+{"timestamp":"2026-04-20T06:14:56.165Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T06:14:57.716Z","level":"INFO","message":"Starting plan generation","prompt":"setup django project","engine":"ollama"}
+{"timestamp":"2026-04-20T06:15:08.282Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T06:15:09.853Z","level":"INFO","message":"Starting plan generation","prompt":"check pip version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:15:11.162Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"pip"}}}
+{"timestamp":"2026-04-20T06:15:11.209Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-pip-version-1163.sh","id":"69e5c46fc5e7c4ed0aa2cda8"}
+{"timestamp":"2026-04-20T06:15:11.245Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:15:12.506Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"go"}}}
+{"timestamp":"2026-04-20T06:15:12.520Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-2507.sh","id":"69e5c470c5e7c4ed0aa2cdaa"}
+{"timestamp":"2026-04-20T06:15:14.063Z","level":"INFO","message":"Starting plan generation","prompt":"install go 1.21","engine":"ollama"}
+{"timestamp":"2026-04-20T06:15:15.365Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"go"}}}
+{"timestamp":"2026-04-20T06:15:15.403Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-go-1-21-5366.sh","id":"69e5c473c5e7c4ed0aa2cdac"}
+{"timestamp":"2026-04-20T06:15:16.932Z","level":"INFO","message":"Starting plan generation","prompt":"create go module","engine":"ollama"}
+{"timestamp":"2026-04-20T06:15:18.505Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_GO_MODULE","payload":{"action":"RUN_COMMAND","command":"go mod init"}}}
+{"timestamp":"2026-04-20T06:15:18.507Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: CREATE_GO_MODULE","stack":"Error: Unsupported action: CREATE_GO_MODULE\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:60:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2042:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)"}
+{"timestamp":"2026-04-20T06:15:20.032Z","level":"INFO","message":"Starting plan generation","prompt":"setup go project","engine":"ollama"}
+{"timestamp":"2026-04-20T06:15:26.439Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T06:15:28.010Z","level":"INFO","message":"Starting plan generation","prompt":"install golangci-lint","engine":"ollama"}
+{"timestamp":"2026-04-20T06:15:32.275Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"golangci-lint"}}}
+{"timestamp":"2026-04-20T06:15:32.340Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-golangci-lint-2286.sh","id":"69e5c484c5e7c4ed0aa2cdae"}
+{"timestamp":"2026-04-20T06:15:33.931Z","level":"INFO","message":"Starting plan generation","prompt":"check gopath","engine":"ollama"}
+{"timestamp":"2026-04-20T06:15:35.469Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"gopath"}}}
+{"timestamp":"2026-04-20T06:15:35.522Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-gopath-5471.sh","id":"69e5c487c5e7c4ed0aa2cdb0"}
+{"timestamp":"2026-04-20T06:15:35.543Z","level":"INFO","message":"Starting plan generation","prompt":"check node version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:15:36.850Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"node"}}}
+{"timestamp":"2026-04-20T06:15:36.865Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-node-version-6851.sh","id":"69e5c488c5e7c4ed0aa2cdb2"}
+{"timestamp":"2026-04-20T06:15:38.388Z","level":"INFO","message":"Starting plan generation","prompt":"install node 18","engine":"ollama"}
+{"timestamp":"2026-04-20T06:15:39.803Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"node@18"}}}
+{"timestamp":"2026-04-20T06:15:39.822Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-node-18-9805.sh","id":"69e5c48bc5e7c4ed0aa2cdb4"}
+{"timestamp":"2026-04-20T06:15:41.368Z","level":"INFO","message":"Starting plan generation","prompt":"create node project","engine":"ollama"}
+{"timestamp":"2026-04-20T06:15:46.390Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_NODE_PROJECT","payload":{}}}
+{"timestamp":"2026-04-20T06:15:46.403Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: CREATE_NODE_PROJECT","stack":"Error: Unsupported action: CREATE_NODE_PROJECT\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:60:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2042:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)"}
+{"timestamp":"2026-04-20T06:15:47.984Z","level":"INFO","message":"Starting plan generation","prompt":"install npm packages express and nodemon","engine":"ollama"}
+{"timestamp":"2026-04-20T06:15:55.116Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T06:15:56.669Z","level":"INFO","message":"Starting plan generation","prompt":"check npm version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:15:57.944Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"npm"}}}
+{"timestamp":"2026-04-20T06:15:58.006Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-npm-version-7945.sh","id":"69e5c49dc5e7c4ed0aa2cdb6"}
+{"timestamp":"2026-04-20T06:15:59.540Z","level":"INFO","message":"Starting plan generation","prompt":"setup react app","engine":"ollama"}
+{"timestamp":"2026-04-20T06:16:12.906Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T06:16:12.979Z","level":"INFO","message":"Starting plan generation","prompt":"check docker version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:16:14.267Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"docker"}}}
+{"timestamp":"2026-04-20T06:16:14.321Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-docker-version-4268.sh","id":"69e5c4aec5e7c4ed0aa2cdb8"}
+{"timestamp":"2026-04-20T06:16:15.865Z","level":"INFO","message":"Starting plan generation","prompt":"install docker","engine":"ollama"}
+{"timestamp":"2026-04-20T06:16:22.846Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T06:16:24.376Z","level":"INFO","message":"Starting plan generation","prompt":"check git version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:16:25.697Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"git"}}}
+{"timestamp":"2026-04-20T06:16:25.712Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-git-version-5698.sh","id":"69e5c4b9c5e7c4ed0aa2cdba"}
+{"timestamp":"2026-04-20T06:16:27.251Z","level":"INFO","message":"Starting plan generation","prompt":"install kubectl","engine":"ollama"}
+{"timestamp":"2026-04-20T06:16:28.591Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"kubectl"}}}
+{"timestamp":"2026-04-20T06:16:28.606Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-kubectl-8592.sh","id":"69e5c4bcc5e7c4ed0aa2cdbc"}
+{"timestamp":"2026-04-20T06:16:30.137Z","level":"INFO","message":"Starting plan generation","prompt":"check terraform version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:16:33.260Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"terraform"}}}
+{"timestamp":"2026-04-20T06:16:33.325Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-terraform-version-3266.sh","id":"69e5c4c1c5e7c4ed0aa2cdbe"}
+{"timestamp":"2026-04-20T06:16:34.974Z","level":"INFO","message":"Starting plan generation","prompt":"install ansible","engine":"ollama"}
+{"timestamp":"2026-04-20T06:16:36.333Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"ansible"}}}
+{"timestamp":"2026-04-20T06:16:36.349Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-ansible-6334.sh","id":"69e5c4c4c5e7c4ed0aa2cdc0"}
+{"timestamp":"2026-04-20T06:16:36.378Z","level":"INFO","message":"Starting plan generation","prompt":"check system info","engine":"ollama"}
+{"timestamp":"2026-04-20T06:16:43.746Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T06:16:45.333Z","level":"INFO","message":"Starting plan generation","prompt":"create backup directory","engine":"ollama"}
+{"timestamp":"2026-04-20T06:16:46.937Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/Users/username/Backup"}}}
+{"timestamp":"2026-04-20T06:16:46.991Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-backup-directory-6947.sh","id":"69e5c4cec5e7c4ed0aa2cdc2"}
+{"timestamp":"2026-04-20T06:16:48.514Z","level":"INFO","message":"Starting plan generation","prompt":"check disk space","engine":"ollama"}
+{"timestamp":"2026-04-20T06:16:49.746Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_DISK_SPACE","payload":{}}}
+{"timestamp":"2026-04-20T06:16:49.749Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: CHECK_DISK_SPACE","stack":"Error: Unsupported action: CHECK_DISK_SPACE\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:60:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2042:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)"}
+{"timestamp":"2026-04-20T06:16:51.269Z","level":"INFO","message":"Starting plan generation","prompt":"list all installed packages","engine":"ollama"}
+{"timestamp":"2026-04-20T06:16:52.611Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"LIST_INSTALLED_PACKAGES","payload":{}}}
+{"timestamp":"2026-04-20T06:16:52.612Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: LIST_INSTALLED_PACKAGES","stack":"Error: Unsupported action: LIST_INSTALLED_PACKAGES\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:60:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2042:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)"}
+{"timestamp":"2026-04-20T06:16:54.123Z","level":"INFO","message":"Starting plan generation","prompt":"update system packages","engine":"ollama"}
+{"timestamp":"2026-04-20T06:16:55.349Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"UPDATE_PACKAGES","payload":{}}}
+{"timestamp":"2026-04-20T06:16:55.352Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: UPDATE_PACKAGES","stack":"Error: Unsupported action: UPDATE_PACKAGES\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:60:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2042:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)"}
+{"timestamp":"2026-04-20T06:16:56.878Z","level":"INFO","message":"Starting plan generation","prompt":"check memory usage","engine":"ollama"}
+{"timestamp":"2026-04-20T06:16:58.129Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_MEMORY_USAGE","payload":{}}}
+{"timestamp":"2026-04-20T06:16:58.130Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: CHECK_MEMORY_USAGE","stack":"Error: Unsupported action: CHECK_MEMORY_USAGE\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:60:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2042:42\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)"}
+{"timestamp":"2026-04-20T06:16:58.146Z","level":"INFO","message":"Starting plan generation","prompt":"check mysql version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:16:59.377Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"mysql"}}}
+{"timestamp":"2026-04-20T06:16:59.408Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-mysql-version-9377.sh","id":"69e5c4dbc5e7c4ed0aa2cdc4"}
+{"timestamp":"2026-04-20T06:17:00.934Z","level":"INFO","message":"Starting plan generation","prompt":"install postgresql","engine":"ollama"}
+{"timestamp":"2026-04-20T06:17:12.912Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"postgresql"}}}
+{"timestamp":"2026-04-20T06:17:12.972Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-postgresql-2921.sh","id":"69e5c4e8c5e7c4ed0aa2cdc6"}
+{"timestamp":"2026-04-20T06:17:14.692Z","level":"INFO","message":"Starting plan generation","prompt":"setup mongodb","engine":"ollama"}
+{"timestamp":"2026-04-20T06:17:26.291Z","level":"ERROR","message":"AI generation failed","error":"All engines failed validation","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-04-20T06:17:27.881Z","level":"INFO","message":"Starting plan generation","prompt":"check redis version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:17:29.152Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"redis"}}}
+{"timestamp":"2026-04-20T06:17:29.296Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-redis-version-9155.sh","id":"69e5c4f9c5e7c4ed0aa2cdc8"}
+{"timestamp":"2026-04-20T06:17:30.864Z","level":"INFO","message":"Starting plan generation","prompt":"install sqlite3","engine":"ollama"}
+{"timestamp":"2026-04-20T06:17:32.168Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"sqlite3"}}}
+{"timestamp":"2026-04-20T06:17:32.174Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-sqlite3-2169.sh","id":"69e5c4fcc5e7c4ed0aa2cdca"}
+{"timestamp":"2026-04-20T06:17:32.189Z","level":"INFO","message":"Starting plan generation","prompt":"check aws cli version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:17:35.741Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"awscli"}}}
+{"timestamp":"2026-04-20T06:17:35.756Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-aws-cli-version-5745.sh","id":"69e5c4ffc5e7c4ed0aa2cdcc"}
+{"timestamp":"2026-04-20T06:17:37.281Z","level":"INFO","message":"Starting plan generation","prompt":"install azure cli","engine":"ollama"}
+{"timestamp":"2026-04-20T06:17:38.720Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"azure-cli"}}}
+{"timestamp":"2026-04-20T06:17:38.736Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-azure-cli-8721.sh","id":"69e5c502c5e7c4ed0aa2cdce"}
+{"timestamp":"2026-04-20T06:17:40.269Z","level":"INFO","message":"Starting plan generation","prompt":"check gcloud version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:17:41.563Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"gcloud"}}}
+{"timestamp":"2026-04-20T06:17:41.578Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-gcloud-version-1565.sh","id":"69e5c505c5e7c4ed0aa2cdd0"}
+{"timestamp":"2026-04-20T06:17:43.135Z","level":"INFO","message":"Starting plan generation","prompt":"install terraform","engine":"ollama"}
+{"timestamp":"2026-04-20T06:17:44.516Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"terraform"}}}
+{"timestamp":"2026-04-20T06:17:44.528Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-terraform-4517.sh","id":"69e5c508c5e7c4ed0aa2cdd2"}
+{"timestamp":"2026-04-20T06:23:10.391Z","level":"INFO","message":"Starting plan generation","prompt":"check python version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:23:30.305Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-04-20T06:23:30.362Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-python-version-0314.sh","id":"69e5c6629b8121a4709cf156"}
+{"timestamp":"2026-04-20T06:23:31.972Z","level":"INFO","message":"Starting plan generation","prompt":"install python 3.11","engine":"ollama"}
+{"timestamp":"2026-04-20T06:23:34.853Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install python@3.11"}}}
+{"timestamp":"2026-04-20T06:23:34.865Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-python-3-11-4855.sh","id":"69e5c6669b8121a4709cf158"}
+{"timestamp":"2026-04-20T06:23:36.385Z","level":"INFO","message":"Starting plan generation","prompt":"create python virtual environment","engine":"ollama"}
+{"timestamp":"2026-04-20T06:23:36.391Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-python-virtual-environm-6387.sh","id":"69e5c6689b8121a4709cf15a"}
+{"timestamp":"2026-04-20T06:23:37.922Z","level":"INFO","message":"Starting plan generation","prompt":"install pip packages requests and flask","engine":"ollama"}
+{"timestamp":"2026-04-20T06:23:37.929Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-pip-packages-requests--7923.sh","id":"69e5c6699b8121a4709cf15c"}
+{"timestamp":"2026-04-20T06:23:39.451Z","level":"INFO","message":"Starting plan generation","prompt":"setup django project","engine":"ollama"}
+{"timestamp":"2026-04-20T06:23:39.456Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-django-project-9452.sh","id":"69e5c66b9b8121a4709cf15e"}
+{"timestamp":"2026-04-20T06:23:40.977Z","level":"INFO","message":"Starting plan generation","prompt":"check pip version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:23:43.303Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"pip"}}}
+{"timestamp":"2026-04-20T06:23:43.319Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-pip-version-3305.sh","id":"69e5c66f9b8121a4709cf160"}
+{"timestamp":"2026-04-20T06:23:43.351Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:23:44.678Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_GO_VERSION","payload":{}}}
+{"timestamp":"2026-04-20T06:23:44.680Z","level":"ERROR","message":"Generate plan error","error":"Unsupported action: CHECK_GO_VERSION","stack":"Error: Unsupported action: CHECK_GO_VERSION\n    at UnifiedTemplateSystem.mapAction (/Users/atharv2433/UniFix/backend/utils/UnifiedTemplateSystem.js:68:15)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2076:40\n    at Array.map (<anonymous>)\n    at /Users/atharv2433/UniFix/backend/routes/ai.js:2074:51\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)"}
+{"timestamp":"2026-04-20T06:23:46.222Z","level":"INFO","message":"Starting plan generation","prompt":"install go 1.21","engine":"ollama"}
+{"timestamp":"2026-04-20T06:23:48.767Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"go","version":"1.21"}}}
+{"timestamp":"2026-04-20T06:23:48.780Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-go-1-21-8776.sh","id":"69e5c6749b8121a4709cf162"}
+{"timestamp":"2026-04-20T06:23:50.307Z","level":"INFO","message":"Starting plan generation","prompt":"create go module","engine":"ollama"}
+{"timestamp":"2026-04-20T06:23:50.313Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-go-module-0308.sh","id":"69e5c6769b8121a4709cf164"}
+{"timestamp":"2026-04-20T06:23:51.867Z","level":"INFO","message":"Starting plan generation","prompt":"setup go project","engine":"ollama"}
+{"timestamp":"2026-04-20T06:23:51.873Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-go-project-1868.sh","id":"69e5c6779b8121a4709cf166"}
+{"timestamp":"2026-04-20T06:23:53.392Z","level":"INFO","message":"Starting plan generation","prompt":"install golangci-lint","engine":"ollama"}
+{"timestamp":"2026-04-20T06:23:56.364Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"golangci-lint"}}}
+{"timestamp":"2026-04-20T06:23:56.374Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-golangci-lint-6366.sh","id":"69e5c67c9b8121a4709cf168"}
+{"timestamp":"2026-04-20T06:23:57.895Z","level":"INFO","message":"Starting plan generation","prompt":"check gopath","engine":"ollama"}
+{"timestamp":"2026-04-20T06:23:59.903Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"gopath"}}}
+{"timestamp":"2026-04-20T06:23:59.911Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-gopath-9904.sh","id":"69e5c67f9b8121a4709cf16a"}
+{"timestamp":"2026-04-20T06:23:59.937Z","level":"INFO","message":"Starting plan generation","prompt":"check node version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:01.468Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"node"}}}
+{"timestamp":"2026-04-20T06:24:01.476Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-node-version-1470.sh","id":"69e5c6819b8121a4709cf16c"}
+{"timestamp":"2026-04-20T06:24:02.997Z","level":"INFO","message":"Starting plan generation","prompt":"install node 18","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:05.553Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install node@18"}}}
+{"timestamp":"2026-04-20T06:24:05.560Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-node-18-5554.sh","id":"69e5c6859b8121a4709cf16e"}
+{"timestamp":"2026-04-20T06:24:07.076Z","level":"INFO","message":"Starting plan generation","prompt":"create node project","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:07.082Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-node-project-7079.sh","id":"69e5c6879b8121a4709cf170"}
+{"timestamp":"2026-04-20T06:24:08.598Z","level":"INFO","message":"Starting plan generation","prompt":"install npm packages express and nodemon","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:08.602Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-npm-packages-express-a-8599.sh","id":"69e5c6889b8121a4709cf172"}
+{"timestamp":"2026-04-20T06:24:10.152Z","level":"INFO","message":"Starting plan generation","prompt":"check npm version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:11.738Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"npm"}}}
+{"timestamp":"2026-04-20T06:24:11.748Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-npm-version-1739.sh","id":"69e5c68b9b8121a4709cf174"}
+{"timestamp":"2026-04-20T06:24:13.272Z","level":"INFO","message":"Starting plan generation","prompt":"setup react app","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:13.278Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-react-app-3273.sh","id":"69e5c68d9b8121a4709cf176"}
+{"timestamp":"2026-04-20T06:24:13.293Z","level":"INFO","message":"Starting plan generation","prompt":"check docker version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:16.581Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"docker --version"}}}
+{"timestamp":"2026-04-20T06:24:16.587Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-docker-version-6583.sh","id":"69e5c6909b8121a4709cf178"}
+{"timestamp":"2026-04-20T06:24:18.105Z","level":"INFO","message":"Starting plan generation","prompt":"install docker","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:18.108Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-docker-8105.sh","id":"69e5c6929b8121a4709cf17a"}
+{"timestamp":"2026-04-20T06:24:19.626Z","level":"INFO","message":"Starting plan generation","prompt":"check git version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:20.986Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"git"}}}
+{"timestamp":"2026-04-20T06:24:20.992Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-git-version-0987.sh","id":"69e5c6949b8121a4709cf17c"}
+{"timestamp":"2026-04-20T06:24:22.510Z","level":"INFO","message":"Starting plan generation","prompt":"install kubectl","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:24.866Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"kubectl"}}}
+{"timestamp":"2026-04-20T06:24:24.873Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-kubectl-4868.sh","id":"69e5c6989b8121a4709cf17e"}
+{"timestamp":"2026-04-20T06:24:26.393Z","level":"INFO","message":"Starting plan generation","prompt":"check terraform version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:27.767Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"terraform"}}}
+{"timestamp":"2026-04-20T06:24:27.773Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-terraform-version-7768.sh","id":"69e5c69b9b8121a4709cf180"}
+{"timestamp":"2026-04-20T06:24:29.336Z","level":"INFO","message":"Starting plan generation","prompt":"install ansible","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:31.800Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install ansible"}}}
+{"timestamp":"2026-04-20T06:24:31.804Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-ansible-1801.sh","id":"69e5c69f9b8121a4709cf182"}
+{"timestamp":"2026-04-20T06:24:31.821Z","level":"INFO","message":"Starting plan generation","prompt":"check system info","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:31.825Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-system-info-1822.sh","id":"69e5c69f9b8121a4709cf184"}
+{"timestamp":"2026-04-20T06:24:33.339Z","level":"INFO","message":"Starting plan generation","prompt":"create backup directory","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:35.048Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/home/user/backup"}}}
+{"timestamp":"2026-04-20T06:24:35.053Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-backup-directory-5050.sh","id":"69e5c6a39b8121a4709cf186"}
+{"timestamp":"2026-04-20T06:24:36.575Z","level":"INFO","message":"Starting plan generation","prompt":"check disk space","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:36.579Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-disk-space-6576.sh","id":"69e5c6a49b8121a4709cf188"}
+{"timestamp":"2026-04-20T06:24:38.099Z","level":"INFO","message":"Starting plan generation","prompt":"list all installed packages","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:38.102Z","level":"INFO","message":"Script saved successfully","filename":"auto-list-all-installed-packages-8099.sh","id":"69e5c6a69b8121a4709cf18a"}
+{"timestamp":"2026-04-20T06:24:39.664Z","level":"INFO","message":"Starting plan generation","prompt":"update system packages","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:39.668Z","level":"INFO","message":"Script saved successfully","filename":"auto-update-system-packages-9664.sh","id":"69e5c6a79b8121a4709cf18c"}
+{"timestamp":"2026-04-20T06:24:41.197Z","level":"INFO","message":"Starting plan generation","prompt":"check memory usage","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:41.200Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-memory-usage-1198.sh","id":"69e5c6a99b8121a4709cf18e"}
+{"timestamp":"2026-04-20T06:24:41.215Z","level":"INFO","message":"Starting plan generation","prompt":"check mysql version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:42.765Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"mysql"}}}
+{"timestamp":"2026-04-20T06:24:42.770Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-mysql-version-2766.sh","id":"69e5c6aa9b8121a4709cf190"}
+{"timestamp":"2026-04-20T06:24:44.292Z","level":"INFO","message":"Starting plan generation","prompt":"install postgresql","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:47.370Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"postgresql"}}}
+{"timestamp":"2026-04-20T06:24:47.376Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-postgresql-7372.sh","id":"69e5c6af9b8121a4709cf192"}
+{"timestamp":"2026-04-20T06:24:48.900Z","level":"INFO","message":"Starting plan generation","prompt":"setup mongodb","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:48.906Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-mongodb-8900.sh","id":"69e5c6b09b8121a4709cf194"}
+{"timestamp":"2026-04-20T06:24:50.423Z","level":"INFO","message":"Starting plan generation","prompt":"check redis version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:51.785Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"redis"}}}
+{"timestamp":"2026-04-20T06:24:51.790Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-redis-version-1786.sh","id":"69e5c6b39b8121a4709cf196"}
+{"timestamp":"2026-04-20T06:24:53.338Z","level":"INFO","message":"Starting plan generation","prompt":"install sqlite3","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:54.952Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"tool":"sqlite3"}}}
+{"timestamp":"2026-04-20T06:24:54.958Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-sqlite3-4953.sh","id":"69e5c6b69b8121a4709cf198"}
+{"timestamp":"2026-04-20T06:24:54.985Z","level":"INFO","message":"Starting plan generation","prompt":"check aws cli version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:24:56.417Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"awscli"}}}
+{"timestamp":"2026-04-20T06:24:56.422Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-aws-cli-version-6418.sh","id":"69e5c6b89b8121a4709cf19a"}
+{"timestamp":"2026-04-20T06:24:57.940Z","level":"INFO","message":"Starting plan generation","prompt":"install azure cli","engine":"ollama"}
+{"timestamp":"2026-04-20T06:25:00.510Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install azure-cli"}}}
+{"timestamp":"2026-04-20T06:25:00.517Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-azure-cli-0512.sh","id":"69e5c6bc9b8121a4709cf19c"}
+{"timestamp":"2026-04-20T06:26:59.193Z","level":"INFO","message":"Starting plan generation","prompt":"check python version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:02.159Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-04-20T06:27:02.178Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-python-version-2163.sh","id":"69e5c736bd1bddd026d41eed"}
+{"timestamp":"2026-04-20T06:27:03.770Z","level":"INFO","message":"Starting plan generation","prompt":"install python 3.11","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:15.831Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install python@3.11"}}}
+{"timestamp":"2026-04-20T06:27:15.883Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-python-3-11-5836.sh","id":"69e5c743bd1bddd026d41eef"}
+{"timestamp":"2026-04-20T06:27:17.432Z","level":"INFO","message":"Starting plan generation","prompt":"create python virtual environment","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:17.435Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-python-virtual-environm-7433.sh","id":"69e5c745bd1bddd026d41ef1"}
+{"timestamp":"2026-04-20T06:27:18.950Z","level":"INFO","message":"Starting plan generation","prompt":"install pip packages requests and flask","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:18.957Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-pip-packages-requests--8951.sh","id":"69e5c746bd1bddd026d41ef3"}
+{"timestamp":"2026-04-20T06:27:20.481Z","level":"INFO","message":"Starting plan generation","prompt":"setup django project","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:20.487Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-django-project-0482.sh","id":"69e5c748bd1bddd026d41ef5"}
+{"timestamp":"2026-04-20T06:27:22.007Z","level":"INFO","message":"Starting plan generation","prompt":"check pip version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:23.074Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"pip"}}}
+{"timestamp":"2026-04-20T06:27:23.083Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-pip-version-3075.sh","id":"69e5c74bbd1bddd026d41ef7"}
+{"timestamp":"2026-04-20T06:27:23.100Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:24.087Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_GO_VERSION","payload":{}}}
+{"timestamp":"2026-04-20T06:27:24.095Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-4089.sh","id":"69e5c74cbd1bddd026d41ef9"}
+{"timestamp":"2026-04-20T06:27:25.629Z","level":"INFO","message":"Starting plan generation","prompt":"install go 1.21","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:28.594Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"go","version":"1.21"}}}
+{"timestamp":"2026-04-20T06:27:28.616Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-go-1-21-8597.sh","id":"69e5c750bd1bddd026d41efb"}
+{"timestamp":"2026-04-20T06:27:30.138Z","level":"INFO","message":"Starting plan generation","prompt":"create go module","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:30.145Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-go-module-0139.sh","id":"69e5c752bd1bddd026d41efd"}
+{"timestamp":"2026-04-20T06:27:31.658Z","level":"INFO","message":"Starting plan generation","prompt":"setup go project","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:31.664Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-go-project-1660.sh","id":"69e5c753bd1bddd026d41eff"}
+{"timestamp":"2026-04-20T06:27:33.185Z","level":"INFO","message":"Starting plan generation","prompt":"install golangci-lint","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:42.336Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"golangci-lint"}}}
+{"timestamp":"2026-04-20T06:27:42.342Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-golangci-lint-2337.sh","id":"69e5c75ebd1bddd026d41f01"}
+{"timestamp":"2026-04-20T06:27:43.865Z","level":"INFO","message":"Starting plan generation","prompt":"check gopath","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:46.333Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew --version"}}}
+{"timestamp":"2026-04-20T06:27:46.338Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-gopath-6334.sh","id":"69e5c762bd1bddd026d41f03"}
+{"timestamp":"2026-04-20T06:27:46.354Z","level":"INFO","message":"Starting plan generation","prompt":"check node version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:47.864Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"node"}}}
+{"timestamp":"2026-04-20T06:27:47.869Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-node-version-7864.sh","id":"69e5c763bd1bddd026d41f05"}
+{"timestamp":"2026-04-20T06:27:49.387Z","level":"INFO","message":"Starting plan generation","prompt":"install node 18","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:51.974Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install node@18"}}}
+{"timestamp":"2026-04-20T06:27:51.979Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-node-18-1975.sh","id":"69e5c767bd1bddd026d41f07"}
+{"timestamp":"2026-04-20T06:27:53.496Z","level":"INFO","message":"Starting plan generation","prompt":"create node project","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:53.500Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-node-project-3496.sh","id":"69e5c769bd1bddd026d41f09"}
+{"timestamp":"2026-04-20T06:27:55.015Z","level":"INFO","message":"Starting plan generation","prompt":"install npm packages express and nodemon","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:55.018Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-npm-packages-express-a-5016.sh","id":"69e5c76bbd1bddd026d41f0b"}
+{"timestamp":"2026-04-20T06:27:56.533Z","level":"INFO","message":"Starting plan generation","prompt":"check npm version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:57.951Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"npm"}}}
+{"timestamp":"2026-04-20T06:27:57.961Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-npm-version-7952.sh","id":"69e5c76dbd1bddd026d41f0d"}
+{"timestamp":"2026-04-20T06:27:59.479Z","level":"INFO","message":"Starting plan generation","prompt":"setup react app","engine":"ollama"}
+{"timestamp":"2026-04-20T06:27:59.482Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-react-app-9480.sh","id":"69e5c76fbd1bddd026d41f0f"}
+{"timestamp":"2026-04-20T06:27:59.490Z","level":"INFO","message":"Starting plan generation","prompt":"check docker version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:00.961Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"docker"}}}
+{"timestamp":"2026-04-20T06:28:00.967Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-docker-version-0963.sh","id":"69e5c770bd1bddd026d41f11"}
+{"timestamp":"2026-04-20T06:28:02.491Z","level":"INFO","message":"Starting plan generation","prompt":"install docker","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:02.495Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-docker-2491.sh","id":"69e5c772bd1bddd026d41f13"}
+{"timestamp":"2026-04-20T06:28:04.024Z","level":"INFO","message":"Starting plan generation","prompt":"check git version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:07.807Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"git"}}}
+{"timestamp":"2026-04-20T06:28:07.817Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-git-version-7808.sh","id":"69e5c777bd1bddd026d41f15"}
+{"timestamp":"2026-04-20T06:28:09.335Z","level":"INFO","message":"Starting plan generation","prompt":"install kubectl","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:11.154Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install kubectl"}}}
+{"timestamp":"2026-04-20T06:28:11.162Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-kubectl-1155.sh","id":"69e5c77bbd1bddd026d41f17"}
+{"timestamp":"2026-04-20T06:28:12.683Z","level":"INFO","message":"Starting plan generation","prompt":"check terraform version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:13.706Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"terraform"}}}
+{"timestamp":"2026-04-20T06:28:13.715Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-terraform-version-3708.sh","id":"69e5c77dbd1bddd026d41f19"}
+{"timestamp":"2026-04-20T06:28:15.237Z","level":"INFO","message":"Starting plan generation","prompt":"install ansible","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:17.044Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install ansible"}}}
+{"timestamp":"2026-04-20T06:28:17.051Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-ansible-7045.sh","id":"69e5c781bd1bddd026d41f1b"}
+{"timestamp":"2026-04-20T06:28:17.068Z","level":"INFO","message":"Starting plan generation","prompt":"check system info","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:17.072Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-system-info-7068.sh","id":"69e5c781bd1bddd026d41f1d"}
+{"timestamp":"2026-04-20T06:28:18.588Z","level":"INFO","message":"Starting plan generation","prompt":"create backup directory","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:19.862Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/home/user/backup"}}}
+{"timestamp":"2026-04-20T06:28:19.873Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-backup-directory-9868.sh","id":"69e5c783bd1bddd026d41f1f"}
+{"timestamp":"2026-04-20T06:28:21.392Z","level":"INFO","message":"Starting plan generation","prompt":"check disk space","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:21.396Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-disk-space-1393.sh","id":"69e5c785bd1bddd026d41f21"}
+{"timestamp":"2026-04-20T06:28:22.906Z","level":"INFO","message":"Starting plan generation","prompt":"list all installed packages","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:22.912Z","level":"INFO","message":"Script saved successfully","filename":"auto-list-all-installed-packages-2907.sh","id":"69e5c786bd1bddd026d41f23"}
+{"timestamp":"2026-04-20T06:28:24.427Z","level":"INFO","message":"Starting plan generation","prompt":"update system packages","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:24.434Z","level":"INFO","message":"Script saved successfully","filename":"auto-update-system-packages-4428.sh","id":"69e5c788bd1bddd026d41f25"}
+{"timestamp":"2026-04-20T06:28:25.953Z","level":"INFO","message":"Starting plan generation","prompt":"check memory usage","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:25.959Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-memory-usage-5954.sh","id":"69e5c789bd1bddd026d41f27"}
+{"timestamp":"2026-04-20T06:28:25.977Z","level":"INFO","message":"Starting plan generation","prompt":"check mysql version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:27.132Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"mysql"}}}
+{"timestamp":"2026-04-20T06:28:27.139Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-mysql-version-7134.sh","id":"69e5c78bbd1bddd026d41f29"}
+{"timestamp":"2026-04-20T06:28:28.660Z","level":"INFO","message":"Starting plan generation","prompt":"install postgresql","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:31.193Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install postgresql"}}}
+{"timestamp":"2026-04-20T06:28:31.201Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-postgresql-1194.sh","id":"69e5c78fbd1bddd026d41f2b"}
+{"timestamp":"2026-04-20T06:28:32.722Z","level":"INFO","message":"Starting plan generation","prompt":"setup mongodb","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:32.735Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-mongodb-2724.sh","id":"69e5c790bd1bddd026d41f2d"}
+{"timestamp":"2026-04-20T06:28:34.256Z","level":"INFO","message":"Starting plan generation","prompt":"check redis version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:38.133Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"redis"}}}
+{"timestamp":"2026-04-20T06:28:38.139Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-redis-version-8134.sh","id":"69e5c796bd1bddd026d41f2f"}
+{"timestamp":"2026-04-20T06:28:39.672Z","level":"INFO","message":"Starting plan generation","prompt":"install sqlite3","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:40.832Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"tool":"sqlite3"}}}
+{"timestamp":"2026-04-20T06:28:40.841Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-sqlite3-0833.sh","id":"69e5c798bd1bddd026d41f31"}
+{"timestamp":"2026-04-20T06:28:40.858Z","level":"INFO","message":"Starting plan generation","prompt":"check aws cli version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:41.912Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"awscli"}}}
+{"timestamp":"2026-04-20T06:28:41.918Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-aws-cli-version-1913.sh","id":"69e5c799bd1bddd026d41f33"}
+{"timestamp":"2026-04-20T06:28:43.435Z","level":"INFO","message":"Starting plan generation","prompt":"install azure cli","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:45.204Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"azure-cli"}}}
+{"timestamp":"2026-04-20T06:28:45.212Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-azure-cli-5205.sh","id":"69e5c79dbd1bddd026d41f35"}
+{"timestamp":"2026-04-20T06:28:46.738Z","level":"INFO","message":"Starting plan generation","prompt":"check gcloud version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:47.788Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"gcloud"}}}
+{"timestamp":"2026-04-20T06:28:47.796Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-gcloud-version-7790.sh","id":"69e5c79fbd1bddd026d41f37"}
+{"timestamp":"2026-04-20T06:28:49.318Z","level":"INFO","message":"Starting plan generation","prompt":"install terraform","engine":"ollama"}
+{"timestamp":"2026-04-20T06:28:51.194Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install terraform"}}}
+{"timestamp":"2026-04-20T06:28:51.203Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-terraform-1195.sh","id":"69e5c7a3bd1bddd026d41f39"}
+{"timestamp":"2026-04-20T06:29:42.901Z","level":"INFO","message":"Starting plan generation","prompt":"check python version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:29:49.389Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-04-20T06:29:49.448Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-python-version-9393.sh","id":"69e5c7ddbd1bddd026d41f3b"}
+{"timestamp":"2026-04-20T06:29:50.999Z","level":"INFO","message":"Starting plan generation","prompt":"install python 3.11","engine":"ollama"}
+{"timestamp":"2026-04-20T06:29:53.423Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install python@3.11"}}}
+{"timestamp":"2026-04-20T06:29:53.427Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-python-3-11-3423.sh","id":"69e5c7e1bd1bddd026d41f3d"}
+{"timestamp":"2026-04-20T06:29:54.952Z","level":"INFO","message":"Starting plan generation","prompt":"create python virtual environment","engine":"ollama"}
+{"timestamp":"2026-04-20T06:29:54.959Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-python-virtual-environm-4953.sh","id":"69e5c7e2bd1bddd026d41f3f"}
+{"timestamp":"2026-04-20T06:29:56.479Z","level":"INFO","message":"Starting plan generation","prompt":"install pip packages requests and flask","engine":"ollama"}
+{"timestamp":"2026-04-20T06:29:56.483Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-pip-packages-requests--6480.sh","id":"69e5c7e4bd1bddd026d41f41"}
+{"timestamp":"2026-04-20T06:29:58.007Z","level":"INFO","message":"Starting plan generation","prompt":"setup django project","engine":"ollama"}
+{"timestamp":"2026-04-20T06:29:58.012Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-django-project-8009.sh","id":"69e5c7e6bd1bddd026d41f43"}
+{"timestamp":"2026-04-20T06:29:59.529Z","level":"INFO","message":"Starting plan generation","prompt":"check pip version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:00.803Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"pip"}}}
+{"timestamp":"2026-04-20T06:30:00.810Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-pip-version-0803.sh","id":"69e5c7e8bd1bddd026d41f45"}
+{"timestamp":"2026-04-20T06:30:00.830Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:02.015Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_GO_VERSION","payload":{}}}
+{"timestamp":"2026-04-20T06:30:02.020Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-2016.sh","id":"69e5c7eabd1bddd026d41f47"}
+{"timestamp":"2026-04-20T06:30:03.575Z","level":"INFO","message":"Starting plan generation","prompt":"install go 1.21","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:05.996Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"go","version":"1.21"}}}
+{"timestamp":"2026-04-20T06:30:06.004Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-go-1-21-5998.sh","id":"69e5c7edbd1bddd026d41f49"}
+{"timestamp":"2026-04-20T06:30:07.527Z","level":"INFO","message":"Starting plan generation","prompt":"create go module","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:07.531Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-go-module-7528.sh","id":"69e5c7efbd1bddd026d41f4b"}
+{"timestamp":"2026-04-20T06:30:09.051Z","level":"INFO","message":"Starting plan generation","prompt":"setup go project","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:09.058Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-go-project-9053.sh","id":"69e5c7f1bd1bddd026d41f4d"}
+{"timestamp":"2026-04-20T06:30:10.580Z","level":"INFO","message":"Starting plan generation","prompt":"install golangci-lint","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:13.091Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"golangci-lint"}}}
+{"timestamp":"2026-04-20T06:30:13.097Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-golangci-lint-3092.sh","id":"69e5c7f5bd1bddd026d41f4f"}
+{"timestamp":"2026-04-20T06:30:14.614Z","level":"INFO","message":"Starting plan generation","prompt":"check gopath","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:27.379Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_GO_MODULE","payload":{"moduleName":"gopath"}}}
+{"timestamp":"2026-04-20T06:30:27.385Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-gopath-7379.sh","id":"69e5c803bd1bddd026d41f51"}
+{"timestamp":"2026-04-20T06:30:27.402Z","level":"INFO","message":"Starting plan generation","prompt":"check node version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:28.770Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"node"}}}
+{"timestamp":"2026-04-20T06:30:28.775Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-node-version-8771.sh","id":"69e5c804bd1bddd026d41f53"}
+{"timestamp":"2026-04-20T06:30:30.299Z","level":"INFO","message":"Starting plan generation","prompt":"install node 18","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:32.771Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install node@18"}}}
+{"timestamp":"2026-04-20T06:30:32.779Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-node-18-2772.sh","id":"69e5c808bd1bddd026d41f55"}
+{"timestamp":"2026-04-20T06:30:34.320Z","level":"INFO","message":"Starting plan generation","prompt":"create node project","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:34.324Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-node-project-4321.sh","id":"69e5c80abd1bddd026d41f57"}
+{"timestamp":"2026-04-20T06:30:35.846Z","level":"INFO","message":"Starting plan generation","prompt":"install npm packages express and nodemon","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:35.856Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-npm-packages-express-a-5847.sh","id":"69e5c80bbd1bddd026d41f59"}
+{"timestamp":"2026-04-20T06:30:37.375Z","level":"INFO","message":"Starting plan generation","prompt":"check npm version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:38.639Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"npm"}}}
+{"timestamp":"2026-04-20T06:30:38.646Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-npm-version-8640.sh","id":"69e5c80ebd1bddd026d41f5b"}
+{"timestamp":"2026-04-20T06:30:40.169Z","level":"INFO","message":"Starting plan generation","prompt":"setup react app","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:40.174Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-react-app-0171.sh","id":"69e5c810bd1bddd026d41f5d"}
+{"timestamp":"2026-04-20T06:30:40.191Z","level":"INFO","message":"Starting plan generation","prompt":"check docker version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:42.461Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"docker --version"}}}
+{"timestamp":"2026-04-20T06:30:42.469Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-docker-version-2462.sh","id":"69e5c812bd1bddd026d41f5f"}
+{"timestamp":"2026-04-20T06:30:43.994Z","level":"INFO","message":"Starting plan generation","prompt":"install docker","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:43.997Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-docker-3994.sh","id":"69e5c813bd1bddd026d41f61"}
+{"timestamp":"2026-04-20T06:30:45.517Z","level":"INFO","message":"Starting plan generation","prompt":"check git version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:30:57.354Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"git"}}}
+{"timestamp":"2026-04-20T06:30:57.366Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-git-version-7355.sh","id":"69e5c821bd1bddd026d41f63"}
+{"timestamp":"2026-04-20T06:30:58.881Z","level":"INFO","message":"Starting plan generation","prompt":"install kubectl","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:00.972Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"kubectl"}}}
+{"timestamp":"2026-04-20T06:31:00.977Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-kubectl-0972.sh","id":"69e5c824bd1bddd026d41f65"}
+{"timestamp":"2026-04-20T06:31:02.499Z","level":"INFO","message":"Starting plan generation","prompt":"check terraform version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:03.722Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"terraform"}}}
+{"timestamp":"2026-04-20T06:31:03.727Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-terraform-version-3723.sh","id":"69e5c827bd1bddd026d41f67"}
+{"timestamp":"2026-04-20T06:31:05.249Z","level":"INFO","message":"Starting plan generation","prompt":"install ansible","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:07.320Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"ansible"}}}
+{"timestamp":"2026-04-20T06:31:07.327Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-ansible-7321.sh","id":"69e5c82bbd1bddd026d41f69"}
+{"timestamp":"2026-04-20T06:31:07.346Z","level":"INFO","message":"Starting plan generation","prompt":"check system info","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:07.349Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-system-info-7346.sh","id":"69e5c82bbd1bddd026d41f6b"}
+{"timestamp":"2026-04-20T06:31:08.864Z","level":"INFO","message":"Starting plan generation","prompt":"create backup directory","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:10.588Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/backup"}}}
+{"timestamp":"2026-04-20T06:31:10.592Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-backup-directory-0589.sh","id":"69e5c82ebd1bddd026d41f6d"}
+{"timestamp":"2026-04-20T06:31:12.115Z","level":"INFO","message":"Starting plan generation","prompt":"check disk space","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:12.118Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-disk-space-2116.sh","id":"69e5c830bd1bddd026d41f6f"}
+{"timestamp":"2026-04-20T06:31:13.637Z","level":"INFO","message":"Starting plan generation","prompt":"list all installed packages","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:13.643Z","level":"INFO","message":"Script saved successfully","filename":"auto-list-all-installed-packages-3639.sh","id":"69e5c831bd1bddd026d41f71"}
+{"timestamp":"2026-04-20T06:31:15.167Z","level":"INFO","message":"Starting plan generation","prompt":"update system packages","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:15.173Z","level":"INFO","message":"Script saved successfully","filename":"auto-update-system-packages-5168.sh","id":"69e5c833bd1bddd026d41f73"}
+{"timestamp":"2026-04-20T06:31:16.698Z","level":"INFO","message":"Starting plan generation","prompt":"check memory usage","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:16.704Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-memory-usage-6699.sh","id":"69e5c834bd1bddd026d41f75"}
+{"timestamp":"2026-04-20T06:31:16.720Z","level":"INFO","message":"Starting plan generation","prompt":"check mysql version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:28.790Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"mysql"}}}
+{"timestamp":"2026-04-20T06:31:28.843Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-mysql-version-8795.sh","id":"69e5c840bd1bddd026d41f77"}
+{"timestamp":"2026-04-20T06:31:30.382Z","level":"INFO","message":"Starting plan generation","prompt":"install postgresql","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:33.477Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install postgresql"}}}
+{"timestamp":"2026-04-20T06:31:33.482Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-postgresql-3478.sh","id":"69e5c845bd1bddd026d41f79"}
+{"timestamp":"2026-04-20T06:31:35.005Z","level":"INFO","message":"Starting plan generation","prompt":"setup mongodb","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:35.009Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-mongodb-5006.sh","id":"69e5c847bd1bddd026d41f7b"}
+{"timestamp":"2026-04-20T06:31:36.524Z","level":"INFO","message":"Starting plan generation","prompt":"check redis version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:37.753Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"redis"}}}
+{"timestamp":"2026-04-20T06:31:37.757Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-redis-version-7754.sh","id":"69e5c849bd1bddd026d41f7d"}
+{"timestamp":"2026-04-20T06:31:39.274Z","level":"INFO","message":"Starting plan generation","prompt":"install sqlite3","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:40.704Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"tool":"sqlite3"}}}
+{"timestamp":"2026-04-20T06:31:40.709Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-sqlite3-0704.sh","id":"69e5c84cbd1bddd026d41f7f"}
+{"timestamp":"2026-04-20T06:31:40.725Z","level":"INFO","message":"Starting plan generation","prompt":"check aws cli version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:42.003Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"awscli"}}}
+{"timestamp":"2026-04-20T06:31:42.007Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-aws-cli-version-2004.sh","id":"69e5c84ebd1bddd026d41f81"}
+{"timestamp":"2026-04-20T06:31:43.526Z","level":"INFO","message":"Starting plan generation","prompt":"install azure cli","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:45.807Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install azure-cli"}}}
+{"timestamp":"2026-04-20T06:31:45.812Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-azure-cli-5807.sh","id":"69e5c851bd1bddd026d41f83"}
+{"timestamp":"2026-04-20T06:31:47.336Z","level":"INFO","message":"Starting plan generation","prompt":"check gcloud version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:50.213Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"gcloud"}}}
+{"timestamp":"2026-04-20T06:31:50.219Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-gcloud-version-0215.sh","id":"69e5c856bd1bddd026d41f85"}
+{"timestamp":"2026-04-20T06:31:51.734Z","level":"INFO","message":"Starting plan generation","prompt":"install terraform","engine":"ollama"}
+{"timestamp":"2026-04-20T06:31:54.136Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install terraform"}}}
+{"timestamp":"2026-04-20T06:31:54.152Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-terraform-4137.sh","id":"69e5c85abd1bddd026d41f87"}
+{"timestamp":"2026-04-20T06:49:16.726Z","level":"INFO","message":"Starting plan generation","prompt":"check python version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:49:30.223Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-04-20T06:49:40.250Z","level":"ERROR","message":"Generate plan error","error":"Operation `scripts.insertOne()` buffering timed out after 10000ms","stack":"MongooseError: Operation `scripts.insertOne()` buffering timed out after 10000ms\n    at Timeout.<anonymous> (/Users/atharv2433/UniFix/backend/node_modules/mongoose/lib/drivers/node-mongodb-native/collection.js:187:23)\n    at listOnTimeout (node:internal/timers:605:17)\n    at process.processTimers (node:internal/timers:541:7)"}
+{"timestamp":"2026-04-20T06:49:41.818Z","level":"INFO","message":"Starting plan generation","prompt":"install python 3.11","engine":"ollama"}
+{"timestamp":"2026-04-20T06:49:44.718Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install python@3.11"}}}
+{"timestamp":"2026-04-20T06:49:48.984Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-python-3-11-4720.sh","id":"69e5cc88476dffbc4c4d9442"}
+{"timestamp":"2026-04-20T06:49:50.514Z","level":"INFO","message":"Starting plan generation","prompt":"create python virtual environment","engine":"ollama"}
+{"timestamp":"2026-04-20T06:49:50.524Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-python-virtual-environm-0517.sh","id":"69e5cc8e476dffbc4c4d9446"}
+{"timestamp":"2026-04-20T06:49:52.044Z","level":"INFO","message":"Starting plan generation","prompt":"install pip packages requests and flask","engine":"ollama"}
+{"timestamp":"2026-04-20T06:49:52.050Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-pip-packages-requests--2045.sh","id":"69e5cc90476dffbc4c4d9448"}
+{"timestamp":"2026-04-20T06:49:53.573Z","level":"INFO","message":"Starting plan generation","prompt":"setup django project","engine":"ollama"}
+{"timestamp":"2026-04-20T06:49:53.578Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-django-project-3574.sh","id":"69e5cc91476dffbc4c4d944a"}
+{"timestamp":"2026-04-20T06:49:55.100Z","level":"INFO","message":"Starting plan generation","prompt":"check pip version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:06.658Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"pip"}}}
+{"timestamp":"2026-04-20T06:50:06.668Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-pip-version-6659.sh","id":"69e5cc9e476dffbc4c4d944c"}
+{"timestamp":"2026-04-20T06:50:06.693Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:08.064Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_GO_VERSION","payload":{}}}
+{"timestamp":"2026-04-20T06:50:08.071Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-8066.sh","id":"69e5cca0476dffbc4c4d944e"}
+{"timestamp":"2026-04-20T06:50:09.598Z","level":"INFO","message":"Starting plan generation","prompt":"install go 1.21","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:12.041Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"go"}}}
+{"timestamp":"2026-04-20T06:50:12.048Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-go-1-21-2043.sh","id":"69e5cca4476dffbc4c4d9450"}
+{"timestamp":"2026-04-20T06:50:13.571Z","level":"INFO","message":"Starting plan generation","prompt":"create go module","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:13.576Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-go-module-3572.sh","id":"69e5cca5476dffbc4c4d9452"}
+{"timestamp":"2026-04-20T06:50:15.098Z","level":"INFO","message":"Starting plan generation","prompt":"setup go project","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:15.102Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-go-project-5099.sh","id":"69e5cca7476dffbc4c4d9454"}
+{"timestamp":"2026-04-20T06:50:16.624Z","level":"INFO","message":"Starting plan generation","prompt":"install golangci-lint","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:19.609Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"golangci-lint"}}}
+{"timestamp":"2026-04-20T06:50:19.616Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-golangci-lint-9609.sh","id":"69e5ccab476dffbc4c4d9456"}
+{"timestamp":"2026-04-20T06:50:21.141Z","level":"INFO","message":"Starting plan generation","prompt":"check gopath","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:21.145Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-gopath-1141.sh","id":"69e5ccad476dffbc4c4d9458"}
+{"timestamp":"2026-04-20T06:50:21.162Z","level":"INFO","message":"Starting plan generation","prompt":"check node version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:22.798Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"node"}}}
+{"timestamp":"2026-04-20T06:50:22.804Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-node-version-2799.sh","id":"69e5ccae476dffbc4c4d945a"}
+{"timestamp":"2026-04-20T06:50:24.324Z","level":"INFO","message":"Starting plan generation","prompt":"install node 18","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:27.474Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install node@18"}}}
+{"timestamp":"2026-04-20T06:50:27.488Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-node-18-7475.sh","id":"69e5ccb3476dffbc4c4d945c"}
+{"timestamp":"2026-04-20T06:50:29.025Z","level":"INFO","message":"Starting plan generation","prompt":"create node project","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:29.033Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-node-project-9031.sh","id":"69e5ccb5476dffbc4c4d945e"}
+{"timestamp":"2026-04-20T06:50:30.545Z","level":"INFO","message":"Starting plan generation","prompt":"install npm packages express and nodemon","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:30.547Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-npm-packages-express-a-0546.sh","id":"69e5ccb6476dffbc4c4d9460"}
+{"timestamp":"2026-04-20T06:50:32.087Z","level":"INFO","message":"Starting plan generation","prompt":"check npm version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:43.871Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"npm"}}}
+{"timestamp":"2026-04-20T06:50:43.880Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-npm-version-3873.sh","id":"69e5ccc3476dffbc4c4d9462"}
+{"timestamp":"2026-04-20T06:50:45.410Z","level":"INFO","message":"Starting plan generation","prompt":"setup react app","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:45.416Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-react-app-5411.sh","id":"69e5ccc5476dffbc4c4d9464"}
+{"timestamp":"2026-04-20T06:50:45.433Z","level":"INFO","message":"Starting plan generation","prompt":"check docker version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:45.436Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-docker-version-5433.sh","id":"69e5ccc5476dffbc4c4d9466"}
+{"timestamp":"2026-04-20T06:50:46.952Z","level":"INFO","message":"Starting plan generation","prompt":"install docker","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:46.957Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-docker-6953.sh","id":"69e5ccc6476dffbc4c4d9468"}
+{"timestamp":"2026-04-20T06:50:48.469Z","level":"INFO","message":"Starting plan generation","prompt":"check git version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:49.947Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"git"}}}
+{"timestamp":"2026-04-20T06:50:49.955Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-git-version-9948.sh","id":"69e5ccc9476dffbc4c4d946a"}
+{"timestamp":"2026-04-20T06:50:51.477Z","level":"INFO","message":"Starting plan generation","prompt":"install kubectl","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:54.254Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install kubectl"}}}
+{"timestamp":"2026-04-20T06:50:54.265Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-kubectl-4255.sh","id":"69e5ccce476dffbc4c4d946c"}
+{"timestamp":"2026-04-20T06:50:55.790Z","level":"INFO","message":"Starting plan generation","prompt":"check terraform version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:50:57.274Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"terraform"}}}
+{"timestamp":"2026-04-20T06:50:57.277Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-terraform-version-7274.sh","id":"69e5ccd1476dffbc4c4d946e"}
+{"timestamp":"2026-04-20T06:50:58.791Z","level":"INFO","message":"Starting plan generation","prompt":"install ansible","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:01.469Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install ansible"}}}
+{"timestamp":"2026-04-20T06:51:01.480Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-ansible-1470.sh","id":"69e5ccd5476dffbc4c4d9470"}
+{"timestamp":"2026-04-20T06:51:01.502Z","level":"INFO","message":"Starting plan generation","prompt":"check system info","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:01.515Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-system-info-1508.sh","id":"69e5ccd5476dffbc4c4d9472"}
+{"timestamp":"2026-04-20T06:51:03.028Z","level":"INFO","message":"Starting plan generation","prompt":"create backup directory","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:03.033Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-backup-directory-3030.sh","id":"69e5ccd7476dffbc4c4d9474"}
+{"timestamp":"2026-04-20T06:51:04.552Z","level":"INFO","message":"Starting plan generation","prompt":"check disk space","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:04.557Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-disk-space-4553.sh","id":"69e5ccd8476dffbc4c4d9476"}
+{"timestamp":"2026-04-20T06:51:06.075Z","level":"INFO","message":"Starting plan generation","prompt":"list all installed packages","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:06.079Z","level":"INFO","message":"Script saved successfully","filename":"auto-list-all-installed-packages-6076.sh","id":"69e5ccda476dffbc4c4d9478"}
+{"timestamp":"2026-04-20T06:51:07.599Z","level":"INFO","message":"Starting plan generation","prompt":"update system packages","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:07.606Z","level":"INFO","message":"Script saved successfully","filename":"auto-update-system-packages-7602.sh","id":"69e5ccdb476dffbc4c4d947a"}
+{"timestamp":"2026-04-20T06:51:09.127Z","level":"INFO","message":"Starting plan generation","prompt":"check memory usage","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:09.132Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-memory-usage-9128.sh","id":"69e5ccdd476dffbc4c4d947c"}
+{"timestamp":"2026-04-20T06:51:09.147Z","level":"INFO","message":"Starting plan generation","prompt":"check mysql version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:11.624Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"mysql"}}}
+{"timestamp":"2026-04-20T06:51:11.629Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-mysql-version-1624.sh","id":"69e5ccdf476dffbc4c4d947e"}
+{"timestamp":"2026-04-20T06:51:13.152Z","level":"INFO","message":"Starting plan generation","prompt":"install postgresql","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:16.953Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install postgresql"}}}
+{"timestamp":"2026-04-20T06:51:16.967Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-postgresql-6955.sh","id":"69e5cce4476dffbc4c4d9480"}
+{"timestamp":"2026-04-20T06:51:18.490Z","level":"INFO","message":"Starting plan generation","prompt":"setup mongodb","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:18.494Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-mongodb-8491.sh","id":"69e5cce6476dffbc4c4d9482"}
+{"timestamp":"2026-04-20T06:51:20.013Z","level":"INFO","message":"Starting plan generation","prompt":"check redis version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:21.580Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"redis"}}}
+{"timestamp":"2026-04-20T06:51:21.591Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-redis-version-1581.sh","id":"69e5cce9476dffbc4c4d9484"}
+{"timestamp":"2026-04-20T06:51:23.122Z","level":"INFO","message":"Starting plan generation","prompt":"install sqlite3","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:24.897Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"tool":"sqlite3"}}}
+{"timestamp":"2026-04-20T06:51:24.915Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-sqlite3-4898.sh","id":"69e5ccec476dffbc4c4d9486"}
+{"timestamp":"2026-04-20T06:51:24.940Z","level":"INFO","message":"Starting plan generation","prompt":"check aws cli version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:26.527Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"awscli"}}}
+{"timestamp":"2026-04-20T06:51:26.545Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-aws-cli-version-6528.sh","id":"69e5ccee476dffbc4c4d9488"}
+{"timestamp":"2026-04-20T06:51:28.075Z","level":"INFO","message":"Starting plan generation","prompt":"install azure cli","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:30.999Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install azure-cli"}}}
+{"timestamp":"2026-04-20T06:51:31.010Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-azure-cli-1000.sh","id":"69e5ccf3476dffbc4c4d948a"}
+{"timestamp":"2026-04-20T06:51:32.532Z","level":"INFO","message":"Starting plan generation","prompt":"check gcloud version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:34.125Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"gcloud"}}}
+{"timestamp":"2026-04-20T06:51:34.132Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-gcloud-version-4126.sh","id":"69e5ccf6476dffbc4c4d948c"}
+{"timestamp":"2026-04-20T06:51:35.661Z","level":"INFO","message":"Starting plan generation","prompt":"install terraform","engine":"ollama"}
+{"timestamp":"2026-04-20T06:51:38.440Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install terraform"}}}
+{"timestamp":"2026-04-20T06:51:38.457Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-terraform-8441.sh","id":"69e5ccfa476dffbc4c4d948e"}
+{"timestamp":"2026-04-20T06:52:03.318Z","level":"INFO","message":"Starting plan generation","prompt":"check python version","engine":"ollama"}
+{"timestamp":"2026-04-20T06:52:05.591Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-04-20T06:52:05.597Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-python-version-5591.sh","id":"69e5cd15476dffbc4c4d9490"}
+{"timestamp":"2026-04-20T07:13:40.465Z","level":"INFO","message":"Starting plan generation","prompt":"check python version","engine":"ollama"}
+{"timestamp":"2026-04-20T07:13:52.575Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-04-20T07:13:52.645Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-python-version-2581.sh","id":"69e5d23064ec60bcdd539d10"}
+{"timestamp":"2026-04-20T07:13:54.261Z","level":"INFO","message":"Starting plan generation","prompt":"install python 3.11","engine":"ollama"}
+{"timestamp":"2026-04-20T07:13:56.972Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-04-20T07:13:56.978Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-python-3-11-6973.sh","id":"69e5d23464ec60bcdd539d12"}
+{"timestamp":"2026-04-20T07:13:58.503Z","level":"INFO","message":"Starting plan generation","prompt":"create python virtual environment","engine":"ollama"}
+{"timestamp":"2026-04-20T07:13:58.509Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-python-virtual-environm-8504.sh","id":"69e5d23664ec60bcdd539d14"}
+{"timestamp":"2026-04-20T07:14:00.040Z","level":"INFO","message":"Starting plan generation","prompt":"install pip packages requests and flask","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:00.055Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-pip-packages-requests--0042.sh","id":"69e5d23864ec60bcdd539d16"}
+{"timestamp":"2026-04-20T07:14:01.575Z","level":"INFO","message":"Starting plan generation","prompt":"setup django project","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:01.582Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-django-project-1576.sh","id":"69e5d23964ec60bcdd539d18"}
+{"timestamp":"2026-04-20T07:14:03.100Z","level":"INFO","message":"Starting plan generation","prompt":"check pip version","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:04.692Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"pip"}}}
+{"timestamp":"2026-04-20T07:14:04.707Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-pip-version-4694.sh","id":"69e5d23c64ec60bcdd539d1a"}
+{"timestamp":"2026-04-20T07:14:04.736Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:06.255Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_GO_VERSION","payload":{}}}
+{"timestamp":"2026-04-20T07:14:06.270Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-6257.sh","id":"69e5d23e64ec60bcdd539d1c"}
+{"timestamp":"2026-04-20T07:14:07.796Z","level":"INFO","message":"Starting plan generation","prompt":"install go 1.21","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:10.495Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"go"}}}
+{"timestamp":"2026-04-20T07:14:10.523Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-go-1-21-0502.sh","id":"69e5d24264ec60bcdd539d1e"}
+{"timestamp":"2026-04-20T07:14:12.057Z","level":"INFO","message":"Starting plan generation","prompt":"create go module","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:12.069Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-go-module-2059.sh","id":"69e5d24464ec60bcdd539d20"}
+{"timestamp":"2026-04-20T07:14:13.588Z","level":"INFO","message":"Starting plan generation","prompt":"setup go project","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:13.593Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-go-project-3589.sh","id":"69e5d24564ec60bcdd539d22"}
+{"timestamp":"2026-04-20T07:14:15.132Z","level":"INFO","message":"Starting plan generation","prompt":"install golangci-lint","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:18.441Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"golangci-lint"}}}
+{"timestamp":"2026-04-20T07:14:18.457Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-golangci-lint-8443.sh","id":"69e5d24a64ec60bcdd539d24"}
+{"timestamp":"2026-04-20T07:14:19.993Z","level":"INFO","message":"Starting plan generation","prompt":"check gopath","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:20.003Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-gopath-9995.sh","id":"69e5d24b64ec60bcdd539d26"}
+{"timestamp":"2026-04-20T07:14:20.035Z","level":"INFO","message":"Starting plan generation","prompt":"check node version","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:21.773Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"node"}}}
+{"timestamp":"2026-04-20T07:14:21.785Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-node-version-1774.sh","id":"69e5d24d64ec60bcdd539d28"}
+{"timestamp":"2026-04-20T07:14:23.316Z","level":"INFO","message":"Starting plan generation","prompt":"install node 18","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:26.042Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_NODE_PROJECT","payload":{}}}
+{"timestamp":"2026-04-20T07:14:26.059Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-node-18-6043.sh","id":"69e5d25264ec60bcdd539d2a"}
+{"timestamp":"2026-04-20T07:14:27.582Z","level":"INFO","message":"Starting plan generation","prompt":"create node project","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:27.588Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-node-project-7583.sh","id":"69e5d25364ec60bcdd539d2c"}
+{"timestamp":"2026-04-20T07:14:29.125Z","level":"INFO","message":"Starting plan generation","prompt":"install npm packages express and nodemon","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:29.135Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-npm-packages-express-a-9127.sh","id":"69e5d25564ec60bcdd539d2e"}
+{"timestamp":"2026-04-20T07:14:30.666Z","level":"INFO","message":"Starting plan generation","prompt":"check npm version","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:32.244Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"npm"}}}
+{"timestamp":"2026-04-20T07:14:32.256Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-npm-version-2245.sh","id":"69e5d25864ec60bcdd539d30"}
+{"timestamp":"2026-04-20T07:14:33.792Z","level":"INFO","message":"Starting plan generation","prompt":"setup react app","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:33.801Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-react-app-3794.sh","id":"69e5d25964ec60bcdd539d32"}
+{"timestamp":"2026-04-20T07:14:33.816Z","level":"INFO","message":"Starting plan generation","prompt":"check docker version","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:33.821Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-docker-version-3817.sh","id":"69e5d25964ec60bcdd539d34"}
+{"timestamp":"2026-04-20T07:14:35.346Z","level":"INFO","message":"Starting plan generation","prompt":"install docker","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:35.357Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-docker-5348.sh","id":"69e5d25b64ec60bcdd539d36"}
+{"timestamp":"2026-04-20T07:14:36.880Z","level":"INFO","message":"Starting plan generation","prompt":"check git version","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:38.408Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"git"}}}
+{"timestamp":"2026-04-20T07:14:38.419Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-git-version-8409.sh","id":"69e5d25e64ec60bcdd539d38"}
+{"timestamp":"2026-04-20T07:14:39.949Z","level":"INFO","message":"Starting plan generation","prompt":"install kubectl","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:42.812Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install kubectl"}}}
+{"timestamp":"2026-04-20T07:14:42.825Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-kubectl-2813.sh","id":"69e5d26264ec60bcdd539d3a"}
+{"timestamp":"2026-04-20T07:14:44.348Z","level":"INFO","message":"Starting plan generation","prompt":"check terraform version","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:45.965Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"terraform"}}}
+{"timestamp":"2026-04-20T07:14:45.976Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-terraform-version-5966.sh","id":"69e5d26564ec60bcdd539d3c"}
+{"timestamp":"2026-04-20T07:14:47.493Z","level":"INFO","message":"Starting plan generation","prompt":"install ansible","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:50.462Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install ansible"}}}
+{"timestamp":"2026-04-20T07:14:50.479Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-ansible-0465.sh","id":"69e5d26a64ec60bcdd539d3e"}
+{"timestamp":"2026-04-20T07:14:50.500Z","level":"INFO","message":"Starting plan generation","prompt":"check system info","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:50.507Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-system-info-0505.sh","id":"69e5d26a64ec60bcdd539d40"}
+{"timestamp":"2026-04-20T07:14:52.020Z","level":"INFO","message":"Starting plan generation","prompt":"create backup directory","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:52.034Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-backup-directory-2025.sh","id":"69e5d26c64ec60bcdd539d42"}
+{"timestamp":"2026-04-20T07:14:53.557Z","level":"INFO","message":"Starting plan generation","prompt":"check disk space","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:53.564Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-disk-space-3558.sh","id":"69e5d26d64ec60bcdd539d44"}
+{"timestamp":"2026-04-20T07:14:55.090Z","level":"INFO","message":"Starting plan generation","prompt":"list all installed packages","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:55.096Z","level":"INFO","message":"Script saved successfully","filename":"auto-list-all-installed-packages-5091.sh","id":"69e5d26f64ec60bcdd539d46"}
+{"timestamp":"2026-04-20T07:14:56.620Z","level":"INFO","message":"Starting plan generation","prompt":"update system packages","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:56.631Z","level":"INFO","message":"Script saved successfully","filename":"auto-update-system-packages-6624.sh","id":"69e5d27064ec60bcdd539d48"}
+{"timestamp":"2026-04-20T07:14:58.160Z","level":"INFO","message":"Starting plan generation","prompt":"check memory usage","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:58.171Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-memory-usage-8163.sh","id":"69e5d27264ec60bcdd539d4a"}
+{"timestamp":"2026-04-20T07:14:58.187Z","level":"INFO","message":"Starting plan generation","prompt":"check mysql version","engine":"ollama"}
+{"timestamp":"2026-04-20T07:14:59.987Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"mysql"}}}
+{"timestamp":"2026-04-20T07:15:00.007Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-mysql-version-9988.sh","id":"69e5d27364ec60bcdd539d4c"}
+{"timestamp":"2026-04-20T07:15:01.552Z","level":"INFO","message":"Starting plan generation","prompt":"install postgresql","engine":"ollama"}
+{"timestamp":"2026-04-20T07:15:06.267Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install --force postgresql"}}}
+{"timestamp":"2026-04-20T07:15:06.326Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-postgresql-6271.sh","id":"69e5d27a64ec60bcdd539d4e"}
+{"timestamp":"2026-04-20T07:15:08.095Z","level":"INFO","message":"Starting plan generation","prompt":"setup mongodb","engine":"ollama"}
+{"timestamp":"2026-04-20T07:15:08.162Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-mongodb-8106.sh","id":"69e5d27c64ec60bcdd539d50"}
+{"timestamp":"2026-04-20T07:15:09.763Z","level":"INFO","message":"Starting plan generation","prompt":"check redis version","engine":"ollama"}
+{"timestamp":"2026-04-20T07:15:12.109Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"redis"}}}
+{"timestamp":"2026-04-20T07:15:12.247Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-redis-version-2131.sh","id":"69e5d28064ec60bcdd539d52"}
+{"timestamp":"2026-04-20T07:15:13.994Z","level":"INFO","message":"Starting plan generation","prompt":"install sqlite3","engine":"ollama"}
+{"timestamp":"2026-04-20T07:15:16.120Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"tool":"sqlite3"}}}
+{"timestamp":"2026-04-20T07:15:16.263Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-sqlite3-6130.sh","id":"69e5d28464ec60bcdd539d54"}
+{"timestamp":"2026-04-20T07:15:16.383Z","level":"INFO","message":"Starting plan generation","prompt":"check aws cli version","engine":"ollama"}
+{"timestamp":"2026-04-20T07:15:18.109Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"awscli"}}}
+{"timestamp":"2026-04-20T07:15:18.216Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-aws-cli-version-8110.sh","id":"69e5d28664ec60bcdd539d56"}
+{"timestamp":"2026-04-20T07:15:19.881Z","level":"INFO","message":"Starting plan generation","prompt":"install azure cli","engine":"ollama"}
+{"timestamp":"2026-04-20T07:15:23.149Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install azure-cli"}}}
+{"timestamp":"2026-04-20T07:15:23.238Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-azure-cli-3163.sh","id":"69e5d28b64ec60bcdd539d58"}
+{"timestamp":"2026-04-20T07:15:24.930Z","level":"INFO","message":"Starting plan generation","prompt":"check gcloud version","engine":"ollama"}
+{"timestamp":"2026-04-20T07:15:26.629Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"gcloud"}}}
+{"timestamp":"2026-04-20T07:15:26.671Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-gcloud-version-6635.sh","id":"69e5d28e64ec60bcdd539d5a"}
+{"timestamp":"2026-04-20T07:15:28.275Z","level":"INFO","message":"Starting plan generation","prompt":"install terraform","engine":"ollama"}
+{"timestamp":"2026-04-20T07:15:31.104Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install terraform"}}}
+{"timestamp":"2026-04-20T07:15:31.223Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-terraform-1112.sh","id":"69e5d29364ec60bcdd539d5c"}
+{"timestamp":"2026-04-20T08:39:14.701Z","level":"INFO","message":"Starting plan generation","prompt":"check java version","engine":"ollama"}
+{"timestamp":"2026-04-20T08:39:26.067Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"java"}}}
+{"timestamp":"2026-04-20T08:39:26.124Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-java-version-6073.sh","id":"69e5e63e4ba92805b9fa373b"}
+{"timestamp":"2026-04-20T08:42:10.660Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T08:42:12.087Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_GO_VERSION","payload":{}}}
+{"timestamp":"2026-04-20T08:42:12.160Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-2092.sh","id":"69e5e6e42189440ce55b08e1"}
+{"timestamp":"2026-04-20T08:42:16.141Z","level":"INFO","message":"Starting plan generation","prompt":"check go version","engine":"ollama"}
+{"timestamp":"2026-04-20T08:42:16.848Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_GO_VERSION","payload":{}}}
+{"timestamp":"2026-04-20T08:42:16.865Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-go-version-6849.sh","id":"69e5e6e82189440ce55b08e3"}
+{"timestamp":"2026-04-20T08:42:17.876Z","level":"INFO","message":"Starting plan generation","prompt":"install node","engine":"ollama"}
+{"timestamp":"2026-04-20T08:42:19.736Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install node"}}}
+{"timestamp":"2026-04-20T08:42:19.752Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-node-9743.sh","id":"69e5e6eb2189440ce55b08e5"}
+{"timestamp":"2026-04-20T08:42:20.760Z","level":"INFO","message":"Starting plan generation","prompt":"create directory test-project","engine":"ollama"}
+{"timestamp":"2026-04-20T08:42:22.817Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew create test-project"}}}
+{"timestamp":"2026-04-20T08:42:22.829Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-directory-test-project-2818.sh","id":"69e5e6ee2189440ce55b08e7"}
+{"timestamp":"2026-04-20T08:42:23.845Z","level":"INFO","message":"Starting plan generation","prompt":"setup react app","engine":"ollama"}
+{"timestamp":"2026-04-20T08:42:23.853Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-react-app-3846.sh","id":"69e5e6ef2189440ce55b08e9"}
+{"timestamp":"2026-04-20T08:45:08.025Z","level":"INFO","message":"Starting plan generation","prompt":"create react application","engine":"ollama"}
+{"timestamp":"2026-04-20T08:45:11.374Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install create-react-app --force"}}}
+{"timestamp":"2026-04-20T08:45:11.423Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-react-application-1375.sh","id":"69e5e7972189440ce55b08eb"}
+{"timestamp":"2026-04-20T08:45:14.348Z","level":"INFO","message":"Starting plan generation","prompt":"install docker","engine":"ollama"}
+{"timestamp":"2026-04-20T08:45:14.364Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-docker-4357.sh","id":"69e5e79a2189440ce55b08ed"}
+{"timestamp":"2026-04-20T08:47:45.865Z","level":"INFO","message":"Starting plan generation","prompt":"create test directory","engine":"ollama"}
+{"timestamp":"2026-04-20T08:47:47.631Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/home/user/test_directory"}}}
+{"timestamp":"2026-04-20T08:47:47.673Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-test-directory-7637.sh","id":"69e5e8332189440ce55b08ef"}
+{"timestamp":"2026-04-20T08:47:55.564Z","level":"INFO","message":"Starting plan generation","prompt":"create test directory","engine":"ollama"}
+{"timestamp":"2026-04-20T08:47:56.917Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/home/user/test_directory"}}}
+{"timestamp":"2026-04-20T08:47:56.933Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-test-directory-6918.sh","id":"69e5e83c2189440ce55b08f1"}
+{"timestamp":"2026-04-20T08:48:00.362Z","level":"INFO","message":"Starting plan generation","prompt":"create test directory","engine":"ollama"}
+{"timestamp":"2026-04-20T08:48:01.404Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/home/user/test_directory"}}}
+{"timestamp":"2026-04-20T08:48:01.416Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-test-directory-1405.sh","id":"69e5e8412189440ce55b08f3"}
+{"timestamp":"2026-04-20T08:48:08.857Z","level":"INFO","message":"Starting plan generation","prompt":"create test directory","engine":"ollama"}
+{"timestamp":"2026-04-20T08:48:10.150Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/home/user/test_directory"}}}
+{"timestamp":"2026-04-20T08:48:10.159Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-test-directory-0151.sh","id":"69e5e84a2189440ce55b08f5"}
+{"timestamp":"2026-04-20T08:48:31.667Z","level":"INFO","message":"Starting plan generation","prompt":"create test directory","engine":"ollama"}
+{"timestamp":"2026-04-20T08:48:33.269Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/home/user/test_directory"}}}
+{"timestamp":"2026-04-20T08:48:33.301Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-test-directory-3270.sh","id":"69e5e8612189440ce55b08f7"}
+{"timestamp":"2026-04-20T08:48:47.609Z","level":"INFO","message":"Starting plan generation","prompt":"create test directory","engine":"ollama"}
+{"timestamp":"2026-04-20T08:48:48.672Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/home/user/test_directory"}}}
+{"timestamp":"2026-04-20T08:48:48.692Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-test-directory-8673.sh","id":"69e5e8702189440ce55b08f9"}
+{"timestamp":"2026-04-20T08:55:20.818Z","level":"INFO","message":"Starting plan generation","prompt":"create test directory","engine":"ollama"}
+{"timestamp":"2026-04-20T08:55:29.230Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/home/user/test_directory"}}}
+{"timestamp":"2026-04-20T08:55:29.282Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-test-directory-9231.sh","id":"69e5ea01a05063674f0a90e1"}
+{"timestamp":"2026-04-20T08:55:33.143Z","level":"INFO","message":"Starting plan generation","prompt":"create react application","engine":"ollama"}
+{"timestamp":"2026-04-20T08:55:35.444Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"npm init react-app my-app"}}}
+{"timestamp":"2026-04-20T08:55:35.453Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-react-application-5445.sh","id":"69e5ea07a05063674f0a90e3"}
+{"timestamp":"2026-04-20T08:55:39.011Z","level":"INFO","message":"Starting plan generation","prompt":"install docker","engine":"ollama"}
+{"timestamp":"2026-04-20T08:55:39.017Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-docker-9012.sh","id":"69e5ea0ba05063674f0a90e5"}
+{"timestamp":"2026-04-20T08:56:34.806Z","level":"INFO","message":"Starting plan generation","prompt":"install terraform","engine":"ollama"}
+{"timestamp":"2026-04-20T08:56:34.844Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-terraform-4811.sh","id":"69e5ea42a05063674f0a90e7"}
+{"timestamp":"2026-04-20T08:56:38.467Z","level":"INFO","message":"Starting plan generation","prompt":"setup python project","engine":"ollama"}
+{"timestamp":"2026-04-20T08:56:41.554Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"python"}}}
+{"timestamp":"2026-04-20T08:56:41.559Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-python-project-1554.sh","id":"69e5ea49a05063674f0a90e9"}
+{"timestamp":"2026-04-20T08:56:44.445Z","level":"INFO","message":"Starting plan generation","prompt":"install terraform","engine":"ollama"}
+{"timestamp":"2026-04-20T08:56:44.449Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-terraform-4446.sh","id":"69e5ea4ca05063674f0a90eb"}
+{"timestamp":"2026-04-20T08:56:50.863Z","level":"INFO","message":"Starting plan generation","prompt":"setup python project","engine":"ollama"}
+{"timestamp":"2026-04-20T08:56:53.287Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"python"}}}
+{"timestamp":"2026-04-20T08:56:53.291Z","level":"INFO","message":"Script saved successfully","filename":"auto-setup-python-project-3287.sh","id":"69e5ea55a05063674f0a90ed"}
+{"timestamp":"2026-04-20T08:59:47.521Z","level":"INFO","message":"Starting plan generation","prompt":"create test directory","engine":"ollama"}
+{"timestamp":"2026-04-20T08:59:49.418Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/tmp/test_dir"}}}
+{"timestamp":"2026-04-20T08:59:49.433Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-test-directory-9420.sh","id":"69e5eb05607e9085c69e5eb4"}
+{"timestamp":"2026-04-20T08:59:53.347Z","level":"INFO","message":"Starting plan generation","prompt":"create react application","engine":"ollama"}
+{"timestamp":"2026-04-20T08:59:55.570Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"npm init react-app my-app"}}}
+{"timestamp":"2026-04-20T08:59:55.576Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-react-application-5571.sh","id":"69e5eb0b607e9085c69e5eb6"}
+{"timestamp":"2026-04-20T09:00:15.089Z","level":"INFO","message":"Starting plan generation","prompt":"create project folder","engine":"ollama"}
+{"timestamp":"2026-04-20T09:00:16.859Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CREATE_DIR","payload":{"path":"/home/user/project"}}}
+{"timestamp":"2026-04-20T09:00:16.945Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-project-folder-6864.sh","id":"69e5eb204e7fe61e21825e22"}
+{"timestamp":"2026-04-20T09:05:11.578Z","level":"INFO","message":"Starting plan generation","prompt":"check python version","engine":"ollama"}
+{"timestamp":"2026-04-20T09:05:13.191Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-04-20T09:05:13.254Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-python-version-3194.sh","id":"69e5ec494e7fe61e21825e24"}
+{"timestamp":"2026-04-20T09:05:33.689Z","level":"INFO","message":"Starting plan generation","prompt":"install python 3.12 ","engine":"ollama"}
+{"timestamp":"2026-04-20T09:05:40.247Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"python3.12"}}}
+{"timestamp":"2026-04-20T09:05:40.283Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-python-3-12--0249.sh","id":"69e5ec644e7fe61e21825e26"}
+{"timestamp":"2026-04-25T04:45:57.699Z","level":"INFO","message":"Starting plan generation","prompt":"check java version","engine":"ollama"}
+{"timestamp":"2026-04-25T04:46:08.405Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"java"}}}
+{"timestamp":"2026-04-25T04:46:08.469Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-java-version-8411.sh","id":"69ec47108d5b7368cbd762fa"}
+{"timestamp":"2026-04-26T03:54:33.596Z","level":"INFO","message":"Starting plan generation","prompt":"check python version","engine":"ollama"}
+{"timestamp":"2026-04-26T03:54:46.268Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-04-26T03:54:46.336Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-python-version-6271.sh","id":"69ed8c86042368af1b0b98ff"}
+{"timestamp":"2026-04-29T05:47:57.519Z","level":"INFO","message":"Starting plan generation","prompt":"check python version","engine":"ollama"}
+{"timestamp":"2026-04-29T05:48:08.123Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-04-29T05:48:08.191Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-python-version-8125.sh","id":"69f19b98603e65653c2ca256"}
+{"timestamp":"2026-05-02T04:32:23.110Z","level":"INFO","message":"Starting plan generation","prompt":"install php","engine":"ollama"}
+{"timestamp":"2026-05-02T04:32:33.755Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"RUN_COMMAND","payload":{"command":"brew install php"}}}
+{"timestamp":"2026-05-02T04:32:33.814Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-php-3757.sh","id":"69f57e6117f1201ce937916f"}
+{"timestamp":"2026-05-02T04:48:29.644Z","level":"INFO","message":"Starting plan generation","prompt":"install php","engine":"ollama"}
+{"timestamp":"2026-05-02T04:48:37.408Z","level":"ERROR","message":"AI generation failed","error":"Request failed with status code 404","engines":{"ollama":"healthy","gemini":"unhealthy"}}
+{"timestamp":"2026-05-02T06:18:39.716Z","level":"INFO","message":"Starting plan generation","prompt":"install php","engine":"ollama"}
+{"timestamp":"2026-05-02T06:19:06.363Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"php"}}}
+{"timestamp":"2026-05-02T06:19:06.494Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-php-6373.sh","id":"69f5975ad94b244c64fe2b04"}
+{"timestamp":"2026-05-02T06:25:24.038Z","level":"INFO","message":"Starting plan generation","prompt":"install php","engine":"ollama"}
+{"timestamp":"2026-05-02T06:25:38.414Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"php"}}}
+{"timestamp":"2026-05-02T06:25:38.550Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-php-8426.sh","id":"69f598e2b4fd113e5f0eb24c"}
+{"timestamp":"2026-05-02T06:27:41.786Z","level":"INFO","message":"Starting plan generation","prompt":"install php","engine":"ollama"}
+{"timestamp":"2026-05-02T06:27:46.770Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"php"}}}
+{"timestamp":"2026-05-02T06:27:46.977Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-php-6777.sh","id":"69f59962b4fd113e5f0eb24e"}
+{"timestamp":"2026-05-02T06:28:36.868Z","level":"INFO","message":"Starting plan generation","prompt":"install go","engine":"ollama"}
+{"timestamp":"2026-05-02T06:28:42.296Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"go"}}}
+{"timestamp":"2026-05-02T06:28:42.394Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-go-2308.sh","id":"69f5999aae40d7c07c6c6501"}
+{"timestamp":"2026-05-02T06:33:46.839Z","level":"INFO","message":"Starting plan generation","prompt":"install php","engine":"ollama"}
+{"timestamp":"2026-05-02T06:33:56.373Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"php"}}}
+{"timestamp":"2026-05-02T06:33:56.483Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-php-6386.sh","id":"69f59ad416964bdf61a49815"}
+{"timestamp":"2026-05-02T06:41:07.757Z","level":"INFO","message":"Starting plan generation","prompt":"install php","engine":"ollama"}
+{"timestamp":"2026-05-02T06:41:25.503Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"php"}}}
+{"timestamp":"2026-05-02T06:41:25.619Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-php-5515.sh","id":"69f59c9527fba9cf62c652ce"}
+{"timestamp":"2026-05-02T06:44:10.382Z","level":"INFO","message":"Starting plan generation","prompt":"install php","engine":"ollama"}
+{"timestamp":"2026-05-02T06:44:10.528Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-php-0388.sh","id":"69f59d3a207f206275186db7"}
+{"timestamp":"2026-05-02T10:03:53.692Z","level":"INFO","message":"Starting plan generation","prompt":"Install php","engine":"ollama"}
+{"timestamp":"2026-05-02T10:03:53.710Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-php-3697.sh","id":"69f5cc0982697d0ec748a177"}
+{"timestamp":"2026-05-02T10:10:38.624Z","level":"INFO","message":"Starting plan generation","prompt":"install rust","engine":"ollama"}
+{"timestamp":"2026-05-02T10:11:02.060Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"INSTALL_TOOL","payload":{"name":"rust"}}}
+{"timestamp":"2026-05-02T10:11:02.137Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-rust-2073.sh","id":"69f5cdb682697d0ec748a179"}
+{"timestamp":"2026-05-04T07:47:15.187Z","level":"INFO","message":"Starting plan generation","prompt":"install python ","engine":"ollama"}
+{"timestamp":"2026-05-04T07:47:15.208Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-python--5191.sh","id":"69f84f036dea2f1eeda16941"}
+{"timestamp":"2026-05-04T08:05:51.778Z","level":"INFO","message":"Starting plan generation","prompt":"check python version","engine":"ollama"}
+{"timestamp":"2026-05-04T08:06:22.666Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"python"}}}
+{"timestamp":"2026-05-04T08:06:22.852Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-python-version-2699.sh","id":"69f8537e6dea2f1eeda16943"}
+{"timestamp":"2026-05-04T08:09:01.889Z","level":"INFO","message":"Starting plan generation","prompt":"check java version","engine":"ollama"}
+{"timestamp":"2026-05-04T08:09:09.844Z","level":"INFO","message":"AI generation successful","engine":"ollama","data":{"name":"CHECK_VERSION","payload":{"tool":"java"}}}
+{"timestamp":"2026-05-04T08:09:09.975Z","level":"INFO","message":"Script saved successfully","filename":"auto-check-java-version-9863.sh","id":"69f854256dea2f1eeda16945"}
+{"timestamp":"2026-05-04T08:47:47.838Z","level":"INFO","message":"Starting plan generation","prompt":"install python","engine":"ollama"}
+{"timestamp":"2026-05-04T08:47:47.856Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-python-7843.sh","id":"69f85d33bdf986af105241c9"}
+{"timestamp":"2026-05-04T10:14:24.458Z","level":"INFO","message":"Starting plan generation","prompt":"install go","engine":"ollama"}
+{"timestamp":"2026-05-04T10:14:24.504Z","level":"INFO","message":"Script saved successfully","filename":"auto-install-go-4465.sh","id":"69f87180bdf986af105241cb"}
+{"timestamp":"2026-05-16T05:31:42.501Z","level":"INFO","message":"Starting JSON plan generation","prompt":"create a text file called hello.txt with content world in my home directory","systemContext":{"packageManagers":["brew","npm"],"homeDir":"/tmp/unifix-test-home","os":"darwin","installedRuntimes":[]}}
+{"timestamp":"2026-05-16T05:32:11.029Z","level":"ERROR","message":"Failed to parse JSON, triggering fallback"}
+{"timestamp":"2026-05-16T05:32:11.040Z","level":"ERROR","message":"Generate plan error","error":"AI output was not valid JSON and no emergency fallback matched."}
+{"timestamp":"2026-05-16T05:33:31.250Z","level":"INFO","message":"Starting JSON plan generation","prompt":"create a text file called hello.txt with content world in my home directory","systemContext":{"packageManagers":["brew","npm"],"homeDir":"/tmp/unifix-test-home","os":"darwin","installedRuntimes":[]}}
+{"timestamp":"2026-05-16T05:33:38.216Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-a-text-file-called-hell-8130.sh"}
+{"timestamp":"2026-05-16T05:35:14.088Z","level":"INFO","message":"Starting JSON plan generation","prompt":"create a text file called hello.txt with content world in my home directory","systemContext":{"packageManagers":["brew","npm"],"homeDir":"/tmp/unifix-test-home","os":"darwin","installedRuntimes":[]}}
+{"timestamp":"2026-05-16T05:35:23.654Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-a-text-file-called-hell-3498.sh"}
+{"timestamp":"2026-05-16T05:51:27.835Z","level":"INFO","message":"Starting JSON plan generation","prompt":"create a text file called hello.txt with content world in my home directory","systemContext":{"os":"darwin","homeDir":"/var/folders/6v/yf3067zs2s19kc7r_p319k340000gn/T/unifix-test-home","packageManagers":["brew","npm"],"arch":"arm64","cpuArchitecture":"arm64"}}
+{"timestamp":"2026-05-16T05:51:28.877Z","level":"ERROR","message":"Failed to parse JSON, triggering fallback"}
+{"timestamp":"2026-05-16T05:51:28.886Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-a-text-file-called-hell-8885.sh"}
+{"timestamp":"2026-05-16T05:51:36.444Z","level":"INFO","message":"Starting JSON plan generation","prompt":"create a text file called hello.txt with content world in my home directory","systemContext":{"os":"darwin","homeDir":"/var/folders/6v/yf3067zs2s19kc7r_p319k340000gn/T/unifix-test-home","packageManagers":["brew","npm"],"arch":"arm64","cpuArchitecture":"arm64"}}
+{"timestamp":"2026-05-16T05:51:37.478Z","level":"ERROR","message":"Failed to parse JSON, triggering fallback"}
+{"timestamp":"2026-05-16T05:51:37.496Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-a-text-file-called-hell-7495.sh"}
+{"timestamp":"2026-05-16T06:00:00.753Z","level":"INFO","message":"Starting JSON plan generation","prompt":"create a text file called hello.txt with content world in my home directory","systemContext":{"os":"darwin","homeDir":"/var/folders/6v/yf3067zs2s19kc7r_p319k340000gn/T/unifix-test-home","packageManagers":["brew","npm"],"arch":"arm64","cpuArchitecture":"arm64"}}
+{"timestamp":"2026-05-16T06:00:01.795Z","level":"ERROR","message":"Failed to parse JSON, triggering fallback"}
+{"timestamp":"2026-05-16T06:00:01.819Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-a-text-file-called-hell-1818.sh"}
+{"timestamp":"2026-05-16T06:04:32.627Z","level":"INFO","message":"Starting JSON plan generation","prompt":"create a text file called hello.txt with content world in my home directory","systemContext":{"os":"darwin","homeDir":"/var/folders/6v/yf3067zs2s19kc7r_p319k340000gn/T/unifix-test-home","packageManagers":["brew","npm"],"arch":"arm64","cpuArchitecture":"arm64"}}
+{"timestamp":"2026-05-16T06:04:33.670Z","level":"ERROR","message":"Failed to parse JSON, triggering fallback"}
+{"timestamp":"2026-05-16T06:04:33.681Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-a-text-file-called-hell-3681.sh"}
+{"timestamp":"2026-05-16T06:04:57.155Z","level":"INFO","message":"Starting JSON plan generation","prompt":"create a text file called hello.txt with content world in my home directory","systemContext":{"os":"darwin","homeDir":"/var/folders/6v/yf3067zs2s19kc7r_p319k340000gn/T/unifix-test-home","packageManagers":["brew","npm"],"arch":"arm64","cpuArchitecture":"arm64"}}
+{"timestamp":"2026-05-16T06:04:58.197Z","level":"ERROR","message":"Failed to parse JSON, triggering fallback"}
+{"timestamp":"2026-05-16T06:04:58.220Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-a-text-file-called-hell-8219.sh"}
+{"timestamp":"2026-05-16T06:12:08.334Z","level":"INFO","message":"Starting JSON plan generation","prompt":"create a text file called hello.txt with content world in my home directory","systemContext":{"os":"darwin","distro":"","arch":"arm64","shell":"","terminal":"","homeDir":"/var/folders/6v/yf3067zs2s19kc7r_p319k340000gn/T/unifix-test-home","hostname":"","platform":"","packageManagers":["brew","npm"],"installedTools":[],"installedRuntimes":[],"runtimes":{},"userAgent":""}}
+{"timestamp":"2026-05-16T06:12:09.378Z","level":"ERROR","message":"Failed to parse JSON, triggering fallback"}
+{"timestamp":"2026-05-16T06:12:09.403Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-a-text-file-called-hell-9402.sh"}
+{"timestamp":"2026-05-16T06:25:47.501Z","level":"INFO","message":"Starting JSON plan generation","prompt":"create a text file called hello.txt with content world in my home directory","systemContext":{"os":"darwin","distro":"","arch":"arm64","shell":"","terminal":"","homeDir":"/var/folders/6v/yf3067zs2s19kc7r_p319k340000gn/T/unifix-test-home","hostname":"","platform":"","packageManagers":["brew","npm"],"installedTools":[],"installedRuntimes":[],"runtimes":{},"userAgent":""}}
+{"timestamp":"2026-05-16T06:25:48.561Z","level":"ERROR","message":"Failed to parse JSON, triggering fallback"}
+{"timestamp":"2026-05-16T06:25:48.575Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-a-text-file-called-hell-8575.sh"}
+{"timestamp":"2026-05-16T06:29:02.198Z","level":"INFO","message":"Starting JSON plan generation","prompt":"create a text file called hello.txt with content world in my home directory","systemContext":{"os":"darwin","distro":"","arch":"arm64","shell":"","terminal":"","homeDir":"/var/folders/6v/yf3067zs2s19kc7r_p319k340000gn/T/unifix-test-home","hostname":"","platform":"","packageManagers":["brew","npm"],"installedTools":[],"installedRuntimes":[],"runtimes":{},"userAgent":""}}
+{"timestamp":"2026-05-16T06:29:03.246Z","level":"ERROR","message":"Failed to parse JSON, triggering fallback"}
+{"timestamp":"2026-05-16T06:29:03.258Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-a-text-file-called-hell-3258.sh"}
+{"timestamp":"2026-05-16T06:35:57.158Z","level":"INFO","message":"Starting JSON plan generation","prompt":"create a text file called hello.txt with content world in my home directory","systemContext":{"os":"darwin","distro":"","arch":"arm64","shell":"","terminal":"","homeDir":"/var/folders/6v/yf3067zs2s19kc7r_p319k340000gn/T/unifix-test-home","hostname":"","platform":"","packageManagers":["brew","npm"],"installedTools":[],"installedRuntimes":[],"runtimes":{},"userAgent":""}}
+{"timestamp":"2026-05-16T06:35:58.227Z","level":"ERROR","message":"Failed to parse JSON, triggering fallback"}
+{"timestamp":"2026-05-16T06:35:58.240Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-a-text-file-called-hell-8240.sh"}
+{"timestamp":"2026-05-16T06:59:40.209Z","level":"INFO","message":"Starting JSON plan generation","prompt":"create a text file called hello.txt with content world in my home directory","systemContext":{"os":"darwin","distro":"","arch":"arm64","shell":"","terminal":"","homeDir":"/var/folders/6v/yf3067zs2s19kc7r_p319k340000gn/T/unifix-test-home","hostname":"","platform":"","packageManagers":["brew","npm"],"installedTools":[],"installedRuntimes":[],"runtimes":{},"userAgent":""}}
+{"timestamp":"2026-05-16T07:00:05.757Z","level":"INFO","message":"Script saved successfully","filename":"auto-create-a-text-file-called-hell-5755.sh"}
+{"timestamp":"2026-05-26T10:17:53.788Z","level":"ERROR","message":"Plan execution error","error":"Validation Engine failed: Bash syntax error: 'bash' is not recognized as an internal or external command,\r\noperable program or batch file."}

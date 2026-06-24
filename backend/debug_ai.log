@@ -1,0 +1,225 @@
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install go
+RESPONSE: {
+  "plan": [
+    {
+      "action": "INSTALL_TOOL",
+      "payload": {
+        "type": "go",
+        "subfolder": ""
+      }
+    },
+    {
+      "action": "CREATE_DIR",
+      "payload": {
+        "path": "/Users/atharv2433/UniFix/projects/go"
+      }
+    },
+    {
+      "action": "CHANGE_DIR",
+      "payload": {
+        "path": "/Users/atharv2433/UniFix/projects/go"
+      }
+    }
+  ]
+}
+VALIDATION ERROR: Missing required field: name for action INSTALL_TOOL on action INSTALL_TOOL
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install go
+RESPONSE: {
+  "plan": [
+    {
+      "action": "CREATE_DIR",
+      "payload": {
+        "path": "/Users/atharv2433/UniFix/projects/go"
+      }
+    },
+    {
+      "action": "RUN_COMMAND",
+      "payload": {
+        "command": "brew install go"
+      }
+    }
+  ]
+}
+VALIDATION ERROR: Command brew install go is BLOCKED in this environment. on action RUN_COMMAND
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install go
+RESPONSE: {"plan": [{"action": "INSTALL_PKG", "payload": {"pkg_name": "go", "pkg_type": "global"}}]}
+VALIDATION ERROR: Missing required field: manager for action INSTALL_PKG on action INSTALL_PKG
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install go
+RESPONSE: {"plan": [{"action": "INSTALL_TOOL", "payload": {"name": "go"}}]}
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install go
+RESPONSE: {"plan": [{"action": "INSTALL_TOOL", "payload": {"name": "go"}}]}
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install go
+RESPONSE: {"plan": [{"action": "INSTALL_TOOL", "payload": {"name": "go"}}]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install go
+RESPONSE: {"plan": [{"action": "INSTALL_TOOL", "payload": {"name": "go"}}]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install go
+RESPONSE: {"plan": [{"action": "INSTALL_TOOL", "payload": {"name": "go"}}]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install go
+RESPONSE: {"plan": [ {"action": "INSTALL_TOOL", "payload": { "name": "go" }} ]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install go
+RESPONSE: {"plan": [ {"action": "INSTALL_TOOL", "payload": {"name": "go"}} ]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting to save to: /Users/atharv2433/scripts/auto-install-go-8277.sh
+[V4 PERSISTENCE] Created directory: /Users/atharv2433/scripts
+[V4 PERSISTENCE] Successfully wrote file: auto-install-go-8277.sh
+[V4 PERSISTENCE] Recorded in Database.
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install go
+RESPONSE: {"plan": [{"action": "INSTALL_TOOL", "payload": {"name": "go"}}]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting to save to: /Users/atharv2433/scripts/auto-install-go-2153.sh
+[V4 PERSISTENCE] Successfully wrote file: auto-install-go-2153.sh
+[V4 PERSISTENCE] Recorded in Database.
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install go
+RESPONSE: {"plan": [{"action": "INSTALL_TOOL", "payload": {"name": "go"}}]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting to save to: /Users/atharv2433/scripts/auto-install-go-8523.sh
+[V4 PERSISTENCE] Successfully wrote file: auto-install-go-8523.sh
+[V4 PERSISTENCE] Recorded in Database.
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install java 
+RESPONSE: {"plan": [ {"action": "INSTALL_TOOL", "payload": { "name": "java" }} ]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting to save to: /Users/atharv2433/scripts/auto-install-java--9143.sh
+[V4 PERSISTENCE] Successfully wrote file: auto-install-java--9143.sh
+[V4 PERSISTENCE] Recorded in Database.
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: check the go version 
+RESPONSE: {"plan": [{"action": "RUN_COMMAND", "command": "go", "args": ["version"]}]}
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install go
+RESPONSE: {"plan": [{"action": "INSTALL_TOOL", "payload": {"name": "go"}}]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting to save to: /Users/atharv2433/UniFix/scripts/auto-install-go-9363.sh
+[V4 PERSISTENCE] Successfully wrote file: auto-install-go-9363.sh
+[V4 PERSISTENCE] Recorded in Database.
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install go
+RESPONSE: {"plan": [{"action": "INSTALL_TOOL", "payload": {"name": "go"}}]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting dynamic save: /Users/atharv2433/UniFix/scripts/auto-install-go-4218.sh
+[V4 PERSISTENCE] Successfully wrote file: auto-install-go-4218.sh
+[V4 PERSISTENCE] Recorded in Database.
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: install go
+RESPONSE: {"plan": [{"action": "INSTALL_TOOL", "payload": {"name": "go"}}]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting dynamic save: /Users/atharv2433/UniFix/scripts/auto-install-go-8332.sh
+[V4 PERSISTENCE] Successfully wrote file: auto-install-go-8332.sh
+[V4 PERSISTENCE] Recorded in Database.
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: check go version
+RESPONSE: {"plan": [ {"action": "RUN_COMMAND", "command": "go version", "args": ["-m"]} ]}
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: check go version
+RESPONSE: {"plan": [{"action": "RUN_COMMAND", "command": "go version"}]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting dynamic save: /Users/atharv2433/UniFix/scripts/auto-check-go-version-8255.sh
+[V4 PERSISTENCE] Successfully wrote file: auto-check-go-version-8255.sh
+[V4 PERSISTENCE] Recorded in Database.
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: check go version
+RESPONSE: {
+  "plan": [
+    {
+      "action": "RUN_COMMAND",
+      "command": "/usr/bin/go",
+      "args": ["version"]
+    }
+  ]
+}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting dynamic save: /Users/atharv2433/UniFix/scripts/auto-check-go-version-4597.sh
+[V4 PERSISTENCE] Successfully wrote file: auto-check-go-version-4597.sh
+[V4 PERSISTENCE] Recorded in Database.
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: check go version
+RESPONSE: {"plan": [{"action": "RUN_COMMAND", "command": "go version", "args": ["-c"]}]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting dynamic save: /Users/atharv2433/UniFix/scripts/auto-check-go-version-4186.sh
+[V4 PERSISTENCE] Successfully wrote file: auto-check-go-version-4186.sh
+[V4 PERSISTENCE] Recorded in Database.
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: check python version
+RESPONSE: {"plan": [ {"action": "RUN_COMMAND", "command": "python3 --version", "args": []} ]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting dynamic save: /Users/atharv2433/UniFix/scripts/auto-check-python-version-9648.sh
+[V4 PERSISTENCE] Successfully wrote file: auto-check-python-version-9648.sh
+[V4 PERSISTENCE] Recorded in Database.
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: check go version
+RESPONSE: {"plan": [{"action": "RUN_COMMAND", "command": "/usr/local/go/bin/go version"}]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting dynamic save: /Users/atharv2433/UniFix/scripts/auto-check-go-version-7784.sh
+[V4 PERSISTENCE] Successfully wrote file: auto-check-go-version-7784.sh
+[V4 PERSISTENCE] Recorded in Database.
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: check go verison
+RESPONSE: {"plan": [{"action": "GET_INFO", "payload": {"target": "go", "type": "version"}}]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting dynamic save: /Users/atharv2433/UniFix/scripts/auto-check-go-verison-8842.sh
+[V4 PERSISTENCE] Successfully wrote file: auto-check-go-verison-8842.sh
+[V4 PERSISTENCE] Recorded in Database.
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: check go version
+RESPONSE: {"plan": [{"action": "CHECK_VERSION", "payload": {"tool": "go"}}]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting dynamic save: /Users/atharv2433/UniFix/scripts/auto-check-go-version-2204.sh
+[V4 PERSISTENCE] Successfully wrote file: auto-check-go-version-2204.sh
+[V4 PERSISTENCE] Recorded in Database.
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: check go version
+RESPONSE: {"plan": [{"action": "CHECK_VERSION", "payload": {"tool": "go"}}]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting dynamic save: /Users/atharv2433/UniFix/scripts/auto-check-go-version-8492.sh
+[V4 PERSISTENCE] Successfully wrote file: auto-check-go-version-8492.sh
+[V4 PERSISTENCE] Recorded in Database.
+
+[--- GEN PLAN (Ollama) ---]
+PROMPT: check go version
+RESPONSE: {"plan": [{"action": "CHECK_VERSION", "payload": {"tool": "go"}}]}
+PLAN VERIFIED & SIMULATED SUCCESSFULLY
+[V4 PERSISTENCE] Attempting dynamic save: /Users/atharv2433/UniFix/scripts/auto-check-go-version-3755.sh
+[V4 PERSISTENCE] Successfully wrote file: auto-check-go-version-3755.sh
+[V4 PERSISTENCE] Recorded in Database.

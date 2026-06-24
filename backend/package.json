@@ -1,0 +1,38 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node tests/smoke.js && node tests/safety-engine.test.js && node tests/execution-engine.test.js && node tests/recovery-loop.test.js && node tests/ai-generate.js && node tests/ai-known-python-install.js && NODE_ENV=development node tests/test_dynamic_pipeline.js && node tests/install-matrix-execution.js && node tests/task-ops-execution.js",
+    "test:ai-lab-matrix": "node tests/ai-lab-prompts-matrix.js",
+    "test:install-matrix": "node tests/install-matrix-execution.js",
+    "test:task-ops": "node tests/task-ops-execution.js",
+    "test:mass-languages": "node tests/ai-mass-language-generation.js",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.2.1",
+    "axios": "^1.7.9",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.4.1",
+    "firebase-admin": "^13.10.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb-memory-server": "^10.1.0",
+    "mongoose": "^8.12.1",
+    "node-cache": "^5.1.2",
+    "node-pty": "^1.1.0",
+    "socket.io": "^4.8.3",
+    "systeminformation": "^5.25.11"
+  }
+}

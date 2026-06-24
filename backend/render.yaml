@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: unifix-api
+    env: node
+    rootDirectory: backend
+    buildCommand: npm install
+    startCommand: ./render-build.sh
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: PORT
+        value: 10000
+      - key: NODE_ENV
+        value: production

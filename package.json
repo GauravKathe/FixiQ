@@ -1,0 +1,51 @@
+{
+  "name": "unifix",
+  "version": "1.0.0",
+  "description": "UniFix Script Runner",
+  "main": "electron/main.js",
+  "author": "",
+  "license": "ISC",
+  "scripts": {
+    "frontend-dev": "cd frontend && npm run dev",
+    "frontend-build": "cd frontend && npm run build",
+    "backend-dev": "cd backend && npm start",
+    "electron-dev": "npx electron .",
+    "electron": "npx electron .",
+    "dev": "concurrently \"npm run frontend-dev\" \"npm run backend-dev\" \"npm run electron-dev\"",
+    "dist": "electron-builder"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "mongoose": "^8.14.1",
+    "react-router-dom": "^7.5.3",
+    "rimraf": "^6.0.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "electron": "^41.2.1",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.unifix.scriptrunner",
+    "productName": "UniFix Script Runner",
+    "files": [
+      "electron/**/*",
+      "frontend/dist/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "backend/shell_scripts",
+        "to": "scripts"
+      },
+      {
+        "from": "scripts",
+        "to": "scripts"
+      }
+    ],
+    "mac": {
+      "target": "dmg"
+    }
+  },
+  "keywords": []
+}
